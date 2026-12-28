@@ -42,3 +42,18 @@ python voxel_jepa/summarize.py runs/10cm
 
 Rows 6 to 100 average two runs; the last row is one run. True features name 63% correctly.
 Limits: still rooms, handheld scans, no robot navigation test yet.
+
+## 10 cm against 20 cm
+
+100 training rooms, 4,000 steps, two runs each, same 6.4 x 6.4 x 3.2 m area, all scored on the same 20 cm blocks
+(29 unseen rooms with at least 50 object voxels, 5 frames seen). The numbers differ slightly from the table above
+because the area and the depth sampling changed.
+
+| Model | Occupancy IoU | Feature cosine | Objects named correctly |
+|---|---|---|---|
+| Best simple guess | 0.488 | 0.341 | 22.0% |
+| 20 cm | 0.582 | 0.498 | 20.1% |
+| 10 cm | 0.593 | 0.499 | 19.8% |
+
+10 cm is slightly better at occupancy (+0.012, 95% range 0.006 to 0.018) and no different on features or names.
+Coarse voxels are therefore not the reason naming is weak.
