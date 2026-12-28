@@ -1,0 +1,4 @@
+loaded 140 2s
+0long rooms 30 {'top1': 0.212, 'top3': 0.433, 'top1_objects_only': 0.236, 'top3_objects_only': 0.456, 'copy_top1': 0.223, 'copy_objects_only': 0.238, 'true_top1': 0.626, 'true_objects_only': 0.643}
+predicted: [('sofa', 5756), ('wall', 3749), ('bathtub', 3191), ('cabinet', 3085), ('mirror', 2707), ('chair', 2610), ('nightstand', 2598), ('pillow', 2025), ('floor', 1975)]
+true: [('cabinet', 8631), ('sofa', 5271), ('chair', 4427), ('curtain', 3711), ('table', 3337), ('door', 2183), ('shelves', 1783), ('counter', 1332), ('window', 1258)]

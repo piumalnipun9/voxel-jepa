@@ -1,0 +1,10 @@
+# datasets, processed voxels, trained models (large; 3RScan has its own terms of use)
+/data/
+/runs/
+*.npz
+*.pt
+*.ply
+*.zip
+3RScan.json
+__pycache__/
+*.pyc

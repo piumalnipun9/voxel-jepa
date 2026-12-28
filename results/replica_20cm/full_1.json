@@ -1,0 +1,276 @@
+[
+ {
+  "room": "room_1",
+  "frames_seen": 1,
+  "cases": 16,
+  "new_voxels": 28411,
+  "occupied_frac": 0.39671254091725033,
+  "occ_iou": {
+   "model": 0.4959841020120891,
+   "height": 0.4275328052961343,
+   "near": 0.3077971878994461,
+   "near_same_height": 0.3705680822245239
+  },
+  "occ_auc": {
+   "model": 0.8365701151445865,
+   "height": 0.7176935971302939,
+   "near": 0.6466986401735043,
+   "near_same_height": 0.6689864127089824
+  },
+  "object_voxels": 2705,
+  "cos": {
+   "model": 0.48673638701438904,
+   "average": 0.0028709375765174627,
+   "height": 0.4467913508415222,
+   "near": 0.35122230648994446,
+   "near_same_height": 0.39397498965263367,
+   "true_feature": 1.0
+  },
+  "cos_objects": {
+   "model": 0.416155606508255,
+   "average": -0.2581506371498108,
+   "height": 0.3762161135673523,
+   "near": 0.3502274751663208,
+   "near_same_height": 0.36111658811569214,
+   "true_feature": 1.0
+  },
+  "name_objects": {
+   "model": 0.16007393715341958,
+   "average": 0.0,
+   "height": 0.0,
+   "near": 0.16857670979667283,
+   "near_same_height": 0.17966728280961183,
+   "true_feature": 0.7785582255083179
+  }
+ },
+ {
+  "room": "room_1",
+  "frames_seen": 5,
+  "cases": 16,
+  "new_voxels": 23277,
+  "occupied_frac": 0.37444687889332817,
+  "occ_iou": {
+   "model": 0.4630779109589041,
+   "height": 0.4152535928826705,
+   "near": 0.272062609412007,
+   "near_same_height": 0.42193037314988535
+  },
+  "occ_auc": {
+   "model": 0.8351262278463987,
+   "height": 0.722213179767955,
+   "near": 0.6173937393476807,
+   "near_same_height": 0.7020675848992034
+  },
+  "object_voxels": 2193,
+  "cos": {
+   "model": 0.4943717122077942,
+   "average": 0.0011701042531058192,
+   "height": 0.45243126153945923,
+   "near": 0.3120381236076355,
+   "near_same_height": 0.38300278782844543,
+   "true_feature": 1.0
+  },
+  "cos_objects": {
+   "model": 0.44138702750205994,
+   "average": -0.25080764293670654,
+   "height": 0.3758293092250824,
+   "near": 0.3048667311668396,
+   "near_same_height": 0.33789968490600586,
+   "true_feature": 1.0
+  },
+  "name_objects": {
+   "model": 0.17647058823529413,
+   "average": 0.0,
+   "height": 0.0,
+   "near": 0.14227086183310533,
+   "near_same_height": 0.1600547195622435,
+   "true_feature": 0.7678978568171455
+  }
+ },
+ {
+  "room": "room_1",
+  "frames_seen": 20,
+  "cases": 16,
+  "new_voxels": 17010,
+  "occupied_frac": 0.3798941798941799,
+  "occ_iou": {
+   "model": 0.3952902843601896,
+   "height": 0.4139598444234206,
+   "near": 0.29268985095812633,
+   "near_same_height": 0.4268361581920904
+  },
+  "occ_auc": {
+   "model": 0.8331439293242241,
+   "height": 0.7186727236044167,
+   "near": 0.6319125567903933,
+   "near_same_height": 0.7045338830421588
+  },
+  "object_voxels": 1732,
+  "cos": {
+   "model": 0.49660995602607727,
+   "average": -0.02201508730649948,
+   "height": 0.4501087963581085,
+   "near": 0.29463592171669006,
+   "near_same_height": 0.3500306308269501,
+   "true_feature": 1.0
+  },
+  "cos_objects": {
+   "model": 0.4844832122325897,
+   "average": -0.2495911419391632,
+   "height": 0.3721723258495331,
+   "near": 0.33238425850868225,
+   "near_same_height": 0.3280475437641144,
+   "true_feature": 1.0
+  },
+  "name_objects": {
+   "model": 0.2517321016166282,
+   "average": 0.0,
+   "height": 0.0,
+   "near": 0.2702078521939954,
+   "near_same_height": 0.25057736720554274,
+   "true_feature": 0.75
+  }
+ },
+ {
+  "room": "office_1",
+  "frames_seen": 1,
+  "cases": 16,
+  "new_voxels": 10610,
+  "occupied_frac": 0.4238454288407163,
+  "occ_iou": {
+   "model": 0.5978282726724311,
+   "height": 0.4087040308334672,
+   "near": 0.5980940542780194,
+   "near_same_height": 0.5472868217054263
+  },
+  "occ_auc": {
+   "model": 0.8984010497428517,
+   "height": 0.6686651816990086,
+   "near": 0.7940001151684779,
+   "near_same_height": 0.7597584095633343
+  },
+  "object_voxels": 1121,
+  "cos": {
+   "model": 0.41012272238731384,
+   "average": -0.05722915381193161,
+   "height": 0.4143734872341156,
+   "near": 0.4971265494823456,
+   "near_same_height": 0.49364909529685974,
+   "true_feature": 1.0
+  },
+  "cos_objects": {
+   "model": 0.43256378173828125,
+   "average": -0.06982573866844177,
+   "height": 0.42966505885124207,
+   "near": 0.5304164886474609,
+   "near_same_height": 0.4944164454936981,
+   "true_feature": 1.0
+  },
+  "name_objects": {
+   "model": 0.11685994647636039,
+   "average": 0.0,
+   "height": 0.02408563782337199,
+   "near": 0.19714540588760035,
+   "near_same_height": 0.17305976806422838,
+   "true_feature": 0.28902765388046386
+  }
+ },
+ {
+  "room": "office_1",
+  "frames_seen": 5,
+  "cases": 16,
+  "new_voxels": 9100,
+  "occupied_frac": 0.4087912087912088,
+  "occ_iou": {
+   "model": 0.5650504080652905,
+   "height": 0.38372093023255816,
+   "near": 0.5657701711491443,
+   "near_same_height": 0.5271966527196653
+  },
+  "occ_auc": {
+   "model": 0.8937949444377824,
+   "height": 0.6563481082863653,
+   "near": 0.7766348882759724,
+   "near_same_height": 0.7507494903465644
+  },
+  "object_voxels": 881,
+  "cos": {
+   "model": 0.4150010049343109,
+   "average": -0.033103134483098984,
+   "height": 0.40884628891944885,
+   "near": 0.46746349334716797,
+   "near_same_height": 0.46244773268699646,
+   "true_feature": 1.0
+  },
+  "cos_objects": {
+   "model": 0.4649583399295807,
+   "average": -0.04811275377869606,
+   "height": 0.43033865094184875,
+   "near": 0.5059503316879272,
+   "near_same_height": 0.4783993363380432,
+   "true_feature": 1.0
+  },
+  "name_objects": {
+   "model": 0.09761634506242906,
+   "average": 0.0,
+   "height": 0.022701475595913734,
+   "near": 0.16685584562996594,
+   "near_same_height": 0.14074914869466515,
+   "true_feature": 0.27695800227014755
+  }
+ },
+ {
+  "room": "office_1",
+  "frames_seen": 20,
+  "cases": 16,
+  "new_voxels": 6866,
+  "occupied_frac": 0.41334110107777455,
+  "occ_iou": {
+   "model": 0.5001650709805217,
+   "height": 0.4002060262683492,
+   "near": 0.5678813286036762,
+   "near_same_height": 0.5057506994093877
+  },
+  "occ_auc": {
+   "model": 0.8971156712736007,
+   "height": 0.6769449652293005,
+   "near": 0.7776072251113244,
+   "near_same_height": 0.7395998447792864
+  },
+  "object_voxels": 561,
+  "cos": {
+   "model": 0.4219575822353363,
+   "average": -0.017656680196523666,
+   "height": 0.41569456458091736,
+   "near": 0.4859907329082489,
+   "near_same_height": 0.5108051300048828,
+   "true_feature": 1.0
+  },
+  "cos_objects": {
+   "model": 0.4554438292980194,
+   "average": -0.11016418784856796,
+   "height": 0.45854565501213074,
+   "near": 0.528968334197998,
+   "near_same_height": 0.5286441445350647,
+   "true_feature": 1.0
+  },
+  "name_objects": {
+   "model": 0.062388591800356503,
+   "average": 0.0,
+   "height": 0.030303030303030304,
+   "near": 0.18538324420677363,
+   "near_same_height": 0.1622103386809269,
+   "true_feature": 0.2014260249554367
+  }
+ },
+ {
+  "room": "TRAIN",
+  "frames_seen": 5,
+  "cos": {
+   "model": 0.7629403471946716
+  },
+  "occ_iou": {
+   "model": 0.7844735276621059
+  }
+ }
+]

@@ -1,0 +1,4 @@
+loaded 140 1s
+0 rooms 30 {'top1': 0.188, 'top3': 0.353, 'top1_objects_only': 0.215, 'top3_objects_only': 0.371, 'copy_top1': 0.223, 'copy_objects_only': 0.238, 'true_top1': 0.626, 'true_objects_only': 0.643}
+predicted: [('sofa', 6304), ('picture', 5188), ('wall', 4811), ('cabinet', 4312), ('chair', 4305), ('counter', 2422), ('floor', 2148), ('shelves', 1506), ('curtain', 1456)]
+true: [('cabinet', 8631), ('sofa', 5271), ('chair', 4427), ('curtain', 3711), ('table', 3337), ('door', 2183), ('shelves', 1783), ('counter', 1332), ('window', 1258)]
