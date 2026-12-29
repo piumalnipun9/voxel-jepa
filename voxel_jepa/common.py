@@ -5,6 +5,7 @@ import numpy as np
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+from scipy.ndimage import distance_transform_edt as edt
 
 G, K, NEXT, MIN_HITS, dev = (64, 64, 32), 64, 20, 5, "cuda"      # G: area in 10 cm voxels; K: feature size
 NYU = ("unlabeled wall floor cabinet bed chair sofa table door window bookshelf picture counter blinds desk shelves curtain dresser pillow mirror "
@@ -56,6 +57,33 @@ def crop(d, x, off):
     return y
 
 
+# Free-space values for a Go2-sized robot, from the finished scan. Voxel 0 is the floor (10 cm voxels).
+CAP, RADIUS, BODY = 1.0, .3, slice(2, 5)                         # metres; body: about 15 to 45 cm above the floor
+
+
+def nav_from(occ, known):
+    """(X, Y, Z) boolean grids -> clearance, valid, fits, valid. Values that unseen space could change are not valid."""
+    pad = lambda x, v: np.pad(x, 1, constant_values=v)
+    obst, unk = occ.copy(), ~known
+    obst[..., :2] = False                                        # floor and its noise are not obstacles
+    unk[..., :2] = False
+    dist = lambda m: edt(~m)[1:-1, 1:-1, 1:-1]*.1 if m.any() else np.full(occ.shape, 9.)
+    d_o, d_u = dist(pad(obst, False)), dist(pad(unk, True))
+    flat = lambda m, v: edt(~np.pad(m, 1, constant_values=v))[1:-1, 1:-1]*.1 if (m.any() or v) else np.full(m.shape, 9.)
+    hit, unsure = flat(obst[..., BODY].any(-1), False) < RADIUS, flat(unk[..., BODY].any(-1), True) < RADIUS
+    floor = occ[..., :2].any(-1)
+    fits, fits_ok = ~hit & floor, hit | (~unsure & floor)
+    up = lambda x: np.repeat(x[..., None], occ.shape[2], 2)
+    low = np.zeros(occ.shape, bool)
+    low[..., :BODY.stop] = True                                  # "fits" is asked only near the floor
+    return np.minimum(d_o, CAP), (d_o <= d_u) | (np.minimum(d_o, d_u) >= CAP), up(fits), up(fits_ok) & low
+
+
+def add_nav(d):
+    n, fr = (x.reshape(d["dim"]).cpu().numpy() > 0 for x in d["full"][0])
+    d["nav"] = torch.tensor(np.stack([x.astype(np.float16).ravel() for x in nav_from(n, n | fr)]), device=dev)
+
+
 def crop_full(d, off):
     y, f = (crop(d, x, off) for x in d["full"])
     return torch.cat([y, f*y[:1]])
@@ -96,12 +124,14 @@ def blk(i, o):
 
 class Net(nn.Module):
     """3D U-Net. One more level at 10 cm, so both sizes look equally far in metres."""
-    def __init__(s, levels, c=48):
+    def __init__(s, levels, free=False, c=48):
         super().__init__()
         w = [c, 2*c, 4*c, 4*c, 4*c][:levels+1]
         s.down = nn.ModuleList([blk(3+K, w[0])]+[blk(i, o) for i, o in zip(w, w[1:])])
         s.up = nn.ModuleList([blk(lower+skip, out) for lower, skip, out in s.plan(w)])
         s.out, s.drop = nn.Conv3d(c, 1+K, 1), nn.Dropout3d(.1)
+        if free:                                                 # 16-d free-space embedding -> clearance, robot fits
+            s.free_emb, s.free_out = nn.Conv3d(c, 16, 1), nn.Conv3d(16, 2, 1)
 
     @staticmethod
     def plan(w):
@@ -120,7 +150,10 @@ class Net(nn.Module):
         for b in s.up:
             k = sk.pop()
             x = b(torch.cat([F.interpolate(x, k.shape[2:], mode="nearest"), k], 1))
-        return s.out(x)
+        if not hasattr(s, "free_emb"):
+            return s.out(x)                                      # occupied, DINO embedding
+        e = s.free_emb(x)
+        return torch.cat([s.out(x), s.free_out(F.gelu(e)), e], 1)
 
 
 def inputs(now, dino=True):

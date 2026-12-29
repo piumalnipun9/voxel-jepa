@@ -16,7 +16,7 @@ import torch.nn.functional as F
 from scipy.ndimage import distance_transform_edt as edt
 from sklearn.metrics import roc_auc_score
 
-from common import G, IGNORED, K, NEXT, Net, crop, crop_full, dev, inputs, is_object, load, merge, observe, place, sample
+from common import add_nav, G, IGNORED, K, NEXT, Net, crop, crop_full, dev, inputs, is_object, load, merge, observe, place, sample
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--data", type=Path, required=True)
@@ -27,8 +27,12 @@ ap.add_argument("--rooms", type=int, default=100)
 ap.add_argument("--steps", type=int, default=4000)
 ap.add_argument("--batch", type=int, default=6)
 ap.add_argument("--seed", type=int, default=0)
+ap.add_argument("--contrast", type=float, default=0, help="weight of the contrastive loss")
+ap.add_argument("--cos", type=float, default=1, help="weight of the plain cosine loss")
+ap.add_argument("--free", action="store_true", help="also predict free-space values")
 ap.add_argument("--no_dino", action="store_true", help="shape-only input")
 a = ap.parse_args()
+assert not a.free or a.voxel == 10
 t0 = time.time()
 torch.manual_seed(a.seed)
 rng = np.random.default_rng(a.seed)
@@ -39,21 +43,38 @@ sp = json.loads(a.split.read_text())
 pool = sp["train"]
 train = pool[:a.rooms] if a.seed == 0 else [pool[i] for i in np.random.default_rng(a.seed).permutation(len(pool))[:a.rooms]]
 rooms = {s: load(a.data, s) for s in sp["test"]+sp["val"]+pool}
+if a.free:
+    for d in rooms.values():
+        add_nav(d)
 print(f"loaded {len(rooms)} rooms {time.time()-t0:.0f}s gpu {torch.cuda.memory_allocated()/2**30:.1f}GiB", flush=True)
-net = Net(3 if a.voxel == 20 else 4).to(dev)
+net = Net(3 if a.voxel == 20 else 4, a.free).to(dev)
 opt = torch.optim.AdamW(net.parameters(), 1e-3, weight_decay=.05)
 sch = torch.optim.lr_scheduler.OneCycleLR(opt, 1e-3, total_steps=a.steps)
 scaler = torch.amp.GradScaler()
 
 # ---------------------------------------------------------------- training
+def contrast(p, q, room, n=768, t=.1):
+    """Within each room, a prediction must resemble the real embeddings in the same way its own real embedding does:
+    close to its own and look-alike voxels, far from the rest. Uses no object labels."""
+    out = []
+    p, q = F.normalize(p, dim=1), F.normalize(q, dim=1)
+    for r in room.unique():
+        i = (room == r).nonzero()[:, 0]
+        i = i[torch.randperm(len(i), device=dev)[:n]]
+        if len(i) >= 16:
+            goal = (q[i]@q[i].T/t).softmax(1)
+            out.append(F.cross_entropy(p[i]@q[i].T/t, goal)+(goal*goal.clamp(min=1e-9).log()).sum(1).mean())     # 0 when perfect
+    return torch.stack(out).mean() if out else p.sum()*0
+
+
 for it in range(a.steps):
     X, Y = [], []
     for _ in range(a.batch):
         d = rooms[train[int(rng.integers(len(train)))]]
         L = int(rng.choice([1, 2, 5, 10, 20]))
-        now, full, _ = sample(d, int(rng.integers(0, d["T"]-L-NEXT+1)), L, a.voxel, rng)
+        now, full, off = sample(d, int(rng.integers(0, d["T"]-L-NEXT+1)), L, a.voxel, rng)
         new = (full[0]+full[1] > 0) & (now[0]+now[1] == 0)
-        x, y = inputs(now, not a.no_dino), torch.cat([new.float(), full[0], full[2]])
+        x, y = inputs(now, not a.no_dino), torch.cat([new.float(), full[0], full[2]]+([crop(d, d["nav"], off)] if a.free else []))
         r, fl = int(rng.integers(4)), rng.random() < .5
         x, y = (torch.rot90(t, r, (1, 2)) for t in (x, y))
         if fl:
@@ -65,16 +86,26 @@ for it in range(a.steps):
     o = o.float()
     new, occ = Y[:, 0] > 0, Y[:, 1]
     m = new & (occ > 0)
-    p, q = o[:, 1:].movedim(1, -1)[m], Y[:, 2:].movedim(1, -1)[m]
+    p, q = o[:, 1:1+K].movedim(1, -1)[m], Y[:, 2:2+K].movedim(1, -1)[m]
     l_occ = F.binary_cross_entropy_with_logits(o[:, 0][new], occ[new])
     l_feat = (1-F.cosine_similarity(p, q)).mean()
+    loss = l_occ+a.cos*(l_feat+.1*F.smooth_l1_loss(p, q))
+    l_con = l_free = torch.zeros((), device=dev)
+    if a.contrast:
+        l_con = contrast(p, q, m.nonzero()[:, 0])
+        loss = loss+a.contrast*l_con
+    if a.free:
+        fr, nav = new & (occ == 0), Y[:, 2+K:]
+        c, f = fr & (nav[:, 1] > 0), fr & (nav[:, 3] > 0)
+        l_free = F.smooth_l1_loss(o[:, 1+K][c], nav[:, 0][c], beta=.1)+.3*F.binary_cross_entropy_with_logits(o[:, 2+K][f], nav[:, 2][f])
+        loss = loss+l_free
     opt.zero_grad()
-    scaler.scale(l_occ+l_feat+.1*F.smooth_l1_loss(p, q)).backward()
+    scaler.scale(loss).backward()
     scaler.unscale_(opt)
     nn.utils.clip_grad_norm_(net.parameters(), 1.)
     scaler.step(opt); scaler.update(); sch.step()
     if it % 250 == 0 or it == a.steps-1:
-        print(f"{it} occ {l_occ.item():.3f} feat {l_feat.item():.3f} {time.time()-t0:.0f}s", flush=True)
+        print(f"{it} occ {l_occ.item():.3f} feat {l_feat.item():.3f} con {l_con.item():.3f} free {l_free.item():.3f} {time.time()-t0:.0f}s", flush=True)
 net.eval()
 
 
@@ -131,7 +162,7 @@ def evaluate(names, L, ruler, starts=None):
                 continue
             with torch.autocast("cuda", torch.float16):
                 o = net(inputs(fine, not a.no_dino)[None])[0].float()
-            p, g = torch.sigmoid(o[:1]), o[1:]
+            p, g = torch.sigmoid(o[:1]), o[1:1+K]
             if vox != a.voxel:                                                  # 10 cm prediction -> 20 cm blocks
                 g = F.avg_pool3d((g*p)[None], 2)[0]/F.avg_pool3d(p[None], 2)[0].clamp(min=1e-6)
                 p = F.max_pool3d(p[None], 2)[0]
@@ -182,7 +213,7 @@ for vox in sorted({20, a.voxel}, reverse=True):
                 res["scores"].append({"room": s, "frames_seen": L, "scored_at_cm": vox, **summary(rs, th)})
     res["train"][vox] = summary(evaluate(train[:30], 5, ruler, [.1, .5, .9]), th)
 a.out.mkdir(parents=True, exist_ok=True)
-tag = f"{a.voxel}cm_{'shape' if a.no_dino else 'dino'}_r{a.rooms}_st{a.steps}_s{a.seed}"
+tag = f"{a.voxel}cm_{'shape' if a.no_dino else 'dino'}{f'_con{a.contrast:g}_cos{a.cos:g}' if a.contrast else ''}{'_free' if a.free else ''}_r{a.rooms}_st{a.steps}_s{a.seed}"
 (a.out/f"{tag}.json").write_text(json.dumps(res, indent=1))
 torch.save(net.state_dict(), a.out/f"{tag}.pt")
 print(f"DONE {tag} {time.time()-t0:.0f}s params {res['params']/1e6:.1f}M gpu {torch.cuda.max_memory_allocated()/2**30:.1f}GiB", flush=True)

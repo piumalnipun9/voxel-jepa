@@ -33,8 +33,9 @@ a = ap.parse_args()
 MIN_OBJECT = 10                                        # voxels
 SOURCES = ("dino", "predicted", "copy")
 rng = np.random.default_rng(0)
-net = Net(4).to(dev)
-net.load_state_dict(torch.load(a.model))
+w = torch.load(a.model)
+net = Net(4, "free_emb.weight" in w).to(dev)
+net.load_state_dict(w)
 net.eval()
 
 
@@ -52,7 +53,7 @@ def predict_room(s):
         if not m.any() or not now[0].any():
             continue
         with torch.autocast("cuda", torch.float16):
-            o = net(inputs(now)[None])[0, 1:].float()
+            o = net(inputs(now)[None])[0, 1:1+K].float()
         i = tuple(torch.tensor(x, device=dev) for x in edt(~(now[0][0] > 0).cpu().numpy(), return_distances=False, return_indices=True))
         v = crop(d, ids, off)[0][m].long()-1
         acc["predicted"].index_add_(0, v, F.normalize(o.movedim(0, -1)[m], dim=1))
@@ -146,10 +147,12 @@ th = {k: float(max(TH, key=lambda t: total(val, k, t)[0])) for k in SOURCES}    
 grouping = {k: [int(x) for x in total(test, k, th[k])] for k in SOURCES}
 grouping["touching_only"] = [int(x) for x in total(test, "dino", -2)]
 rows = {r["room"]: m for r in test if (m := measure(r))}
-avg = {k: ({q: float(np.nanmean([m[k][q] for m in rows.values()])) for q in v} if isinstance(v, dict) else float(np.mean([m[k] for m in rows.values()]))) for k, v in next(iter(rows.values())).items()}
+average = lambda rows: {k: ({q: float(np.nanmean([m[k][q] for m in rows.values()])) for q in v} if isinstance(v, dict) else float(np.mean([m[k] for m in rows.values()]))) for k, v in next(iter(rows.values())).items()}
+avg, val_avg = average(rows), average({r["room"]: m for r in val if (m := measure(r))})
 a.out.mkdir(parents=True, exist_ok=True)
-(a.out/"embedding_map.json").write_text(json.dumps({"rooms": len(rows), "average": avg, "thresholds": th, "objects_found": grouping, "per_room": rows}, indent=1))
-print("rooms", len(rows)); print(json.dumps(avg, indent=1)); print("thresholds", th, "objects found", grouping)
+(a.out/"embedding_map.json").write_text(json.dumps({"rooms": len(rows), "average": avg, "val_average": val_avg, "thresholds": th, "objects_found": grouping, "per_room": rows}, indent=1))
+short = lambda v: {k: {q: round(x, 3) for q, x in v[k].items()} for k in ("same_vs_other", "same_vs_other_near", "other_mean_cos", "pattern_like_dino", "cos_to_own_dino", "finds_itself", "finds_same_kind")}
+print("VAL", json.dumps(short(val_avg))); print("TEST rooms", len(rows), json.dumps(short(avg))); print("thresholds", th, "objects found", grouping)
 
 
 def real_colours(r):
