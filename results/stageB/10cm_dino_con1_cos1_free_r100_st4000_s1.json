@@ -1,0 +1,5141 @@
+{
+ "config": {
+  "data": "data/3rscan_10cm",
+  "split": "splits/3rscan.json",
+  "out": "runs/stageB/free_s1",
+  "voxel": 10,
+  "rooms": 100,
+  "steps": 4000,
+  "batch": 6,
+  "seed": 1,
+  "contrast": 1.0,
+  "cos": 1.0,
+  "free": true,
+  "no_dino": false
+ },
+ "params": 10735027,
+ "commit": "ddf1ff40b579f549f3e65c92ddc088fa54842415",
+ "uncommitted": true,
+ "scores": [
+  {
+   "room": "0cac7584-8d6f-2d13-8df8-c05e4307b418",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 16056,
+   "object_voxels": 2295,
+   "occupied_frac": 0.42700548081714,
+   "occ_iou": {
+    "model": 0.5800958997945005,
+    "height": 0.4307592049527533,
+    "near": 0.4545355191256831,
+    "near_same_height": 0.4715675458830609
+   },
+   "occ_auc": {
+    "model": 0.8639514500152199,
+    "height": 0.6543740170463193,
+    "near": 0.6786370554512708,
+    "near_same_height": 0.6736178402922226
+   },
+   "cos": {
+    "model": 0.42701390385627747,
+    "height": 0.421771377325058,
+    "true_feature": 1.0,
+    "near": 0.2760591208934784,
+    "near_same_height": 0.30891644954681396
+   },
+   "cos_objects": {
+    "model": 0.39451953768730164,
+    "height": 0.316876083612442,
+    "true_feature": 1.0,
+    "near": 0.299654096364975,
+    "near_same_height": 0.342664510011673
+   },
+   "name_objects": {
+    "model": 0.20915032679738563,
+    "height": 0.0,
+    "true_feature": 0.7908496732026143,
+    "near": 0.25620915032679736,
+    "near_same_height": 0.28540305010893247
+   }
+  },
+  {
+   "room": "ab835fae-54c6-29a1-995e-b06cfc555786",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 6567,
+   "object_voxels": 573,
+   "occupied_frac": 0.5961626313385108,
+   "occ_iou": {
+    "model": 0.6116078960688375,
+    "height": 0.5906702754338481,
+    "near": 0.3917479029698481,
+    "near_same_height": 0.37219533655961284
+   },
+   "occ_auc": {
+    "model": 0.7455240412305997,
+    "height": 0.6198248412244356,
+    "near": 0.6271753263639673,
+    "near_same_height": 0.5971251365267592
+   },
+   "cos": {
+    "model": 0.4688738286495209,
+    "height": 0.2863791286945343,
+    "true_feature": 1.0,
+    "near": 0.3548649847507477,
+    "near_same_height": 0.34197747707366943
+   },
+   "cos_objects": {
+    "model": 0.43189331889152527,
+    "height": 0.1814253181219101,
+    "true_feature": 1.0,
+    "near": 0.3324851393699646,
+    "near_same_height": 0.3225789964199066
+   },
+   "name_objects": {
+    "model": 0.34205933682373474,
+    "height": 0.0,
+    "true_feature": 0.900523560209424,
+    "near": 0.3944153577661431,
+    "near_same_height": 0.39965095986038396
+   }
+  },
+  {
+   "room": "4238490c-60a7-271e-9f38-3c651e3b3912",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 4535,
+   "object_voxels": 700,
+   "occupied_frac": 0.6637265711135611,
+   "occ_iou": {
+    "model": 0.6579503433703117,
+    "height": 0.6468563561266636,
+    "near": 0.408095952023988,
+    "near_same_height": 0.4757785467128028
+   },
+   "occ_auc": {
+    "model": 0.7611050596372746,
+    "height": 0.6425141332171451,
+    "near": 0.6195223571700887,
+    "near_same_height": 0.6239224443113122
+   },
+   "cos": {
+    "model": 0.3645375072956085,
+    "height": 0.2549150586128235,
+    "true_feature": 1.0,
+    "near": 0.30424901843070984,
+    "near_same_height": 0.3008109927177429
+   },
+   "cos_objects": {
+    "model": 0.34925398230552673,
+    "height": 0.21523040533065796,
+    "true_feature": 1.0,
+    "near": 0.34213176369667053,
+    "near_same_height": 0.31909555196762085
+   },
+   "name_objects": {
+    "model": 0.18142857142857144,
+    "height": 0.0,
+    "true_feature": 0.5457142857142857,
+    "near": 0.29428571428571426,
+    "near_same_height": 0.25285714285714284
+   }
+  },
+  {
+   "room": "6bde60cb-9162-246f-8cf5-d04f7426e56f",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 9335,
+   "object_voxels": 1608,
+   "occupied_frac": 0.41671130155329406,
+   "occ_iou": {
+    "model": 0.6029440247917878,
+    "height": 0.42770809578107183,
+    "near": 0.49203876773970234,
+    "near_same_height": 0.47176569742941427
+   },
+   "occ_auc": {
+    "model": 0.8814263929314174,
+    "height": 0.7520139464285294,
+    "near": 0.6920541002452664,
+    "near_same_height": 0.7091849790260634
+   },
+   "cos": {
+    "model": 0.4592503011226654,
+    "height": 0.34503427147865295,
+    "true_feature": 1.0,
+    "near": 0.35609105229377747,
+    "near_same_height": 0.4047009348869324
+   },
+   "cos_objects": {
+    "model": 0.49288734793663025,
+    "height": 0.3446226418018341,
+    "true_feature": 1.0,
+    "near": 0.4347427189350128,
+    "near_same_height": 0.5004496574401855
+   },
+   "name_objects": {
+    "model": 0.29912935323383083,
+    "height": 0.11131840796019901,
+    "true_feature": 0.5335820895522388,
+    "near": 0.2860696517412935,
+    "near_same_height": 0.32649253731343286
+   }
+  },
+  {
+   "room": "b1f23308-d255-2761-94da-981d962c6bf8",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 8366,
+   "object_voxels": 373,
+   "occupied_frac": 0.3149653358833373,
+   "occ_iou": {
+    "model": 0.4461190655614167,
+    "height": 0.3243006993006993,
+    "near": 0.4179138321995465,
+    "near_same_height": 0.572678331090175
+   },
+   "occ_auc": {
+    "model": 0.8854020727512444,
+    "height": 0.8419558796213674,
+    "near": 0.6948558341613589,
+    "near_same_height": 0.7935586511919429
+   },
+   "cos": {
+    "model": 0.4032898247241974,
+    "height": 0.34626179933547974,
+    "true_feature": 1.0,
+    "near": 0.3866003751754761,
+    "near_same_height": 0.4048825800418854
+   },
+   "cos_objects": {
+    "model": 0.4148969054222107,
+    "height": 0.40648743510246277,
+    "true_feature": 1.0,
+    "near": 0.2820340692996979,
+    "near_same_height": 0.34922242164611816
+   },
+   "name_objects": {
+    "model": 0.6434316353887399,
+    "height": 0.3136729222520107,
+    "true_feature": 0.9463806970509383,
+    "near": 0.24396782841823056,
+    "near_same_height": 0.30831099195710454
+   }
+  },
+  {
+   "room": "4d3d82b0-8cf4-2e04-80a8-c955ea964c2f",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 9074,
+   "object_voxels": 1373,
+   "occupied_frac": 0.5937844390566454,
+   "occ_iou": {
+    "model": 0.6317662007623888,
+    "height": 0.5833044683062002,
+    "near": 0.38638527451602667,
+    "near_same_height": 0.4201018990273275
+   },
+   "occ_auc": {
+    "model": 0.7388777627661559,
+    "height": 0.6420496543634474,
+    "near": 0.6019824706417388,
+    "near_same_height": 0.6047844610377918
+   },
+   "cos": {
+    "model": 0.4107724130153656,
+    "height": 0.30125877261161804,
+    "true_feature": 1.0,
+    "near": 0.3262195289134979,
+    "near_same_height": 0.3311777114868164
+   },
+   "cos_objects": {
+    "model": 0.392368882894516,
+    "height": 0.18153798580169678,
+    "true_feature": 1.0,
+    "near": 0.3338383436203003,
+    "near_same_height": 0.3215627074241638
+   },
+   "name_objects": {
+    "model": 0.3452294246176256,
+    "height": 0.0,
+    "true_feature": 0.9031318281136198,
+    "near": 0.2942461762563729,
+    "near_same_height": 0.30152949745083757
+   }
+  },
+  {
+   "room": "e61b0e04-bada-2f31-82d6-72831a602ba7",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 27310,
+   "object_voxels": 4168,
+   "occupied_frac": 0.41684364701574517,
+   "occ_iou": {
+    "model": 0.5006426099851705,
+    "height": 0.42810870595670725,
+    "near": 0.34426954927618686,
+    "near_same_height": 0.35855019837267166
+   },
+   "occ_auc": {
+    "model": 0.7858897581391237,
+    "height": 0.715599473195998,
+    "near": 0.5999576374357545,
+    "near_same_height": 0.6247132622956013
+   },
+   "cos": {
+    "model": 0.35798460245132446,
+    "height": 0.3462406396865845,
+    "true_feature": 1.0,
+    "near": 0.2260664999485016,
+    "near_same_height": 0.23742452263832092
+   },
+   "cos_objects": {
+    "model": 0.3259276747703552,
+    "height": 0.30374133586883545,
+    "true_feature": 1.0,
+    "near": 0.2363014966249466,
+    "near_same_height": 0.2643650472164154
+   },
+   "name_objects": {
+    "model": 0.1758637236084453,
+    "height": 0.08877159309021113,
+    "true_feature": 0.6725047984644914,
+    "near": 0.16314779270633398,
+    "near_same_height": 0.17946257197696738
+   }
+  },
+  {
+   "room": "c7895f7c-339c-2d13-819f-3bb0b26c91f6",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 16,
+   "new_voxels": 8005,
+   "object_voxels": 1280,
+   "occupied_frac": 0.5225484072454716,
+   "occ_iou": {
+    "model": 0.6013136288998358,
+    "height": 0.5024681735515718,
+    "near": 0.33852746396571876,
+    "near_same_height": 0.37259571350064113
+   },
+   "occ_auc": {
+    "model": 0.804424864890696,
+    "height": 0.547829369155485,
+    "near": 0.5833343341198264,
+    "near_same_height": 0.5761986326003949
+   },
+   "cos": {
+    "model": 0.3596647083759308,
+    "height": 0.3592190742492676,
+    "true_feature": 1.0,
+    "near": 0.23501671850681305,
+    "near_same_height": 0.2393721491098404
+   },
+   "cos_objects": {
+    "model": 0.34764066338539124,
+    "height": 0.31600552797317505,
+    "true_feature": 1.0,
+    "near": 0.22831463813781738,
+    "near_same_height": 0.23304279148578644
+   },
+   "name_objects": {
+    "model": 0.11953125,
+    "height": 0.0,
+    "true_feature": 0.56171875,
+    "near": 0.14296875,
+    "near_same_height": 0.1109375
+   }
+  },
+  {
+   "room": "0cac75dc-8d6f-2d13-8d08-9c497bd6acdc",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 13360,
+   "object_voxels": 3312,
+   "occupied_frac": 0.47597305389221556,
+   "occ_iou": {
+    "model": 0.5420635627169945,
+    "height": 0.47373057824763737,
+    "near": 0.28319405756731664,
+    "near_same_height": 0.37357036300348084
+   },
+   "occ_auc": {
+    "model": 0.7630219136802936,
+    "height": 0.6469018904787016,
+    "near": 0.5835986317772456,
+    "near_same_height": 0.6159393377609053
+   },
+   "cos": {
+    "model": 0.3423105776309967,
+    "height": 0.3675318956375122,
+    "true_feature": 1.0,
+    "near": 0.11242490261793137,
+    "near_same_height": 0.14047221839427948
+   },
+   "cos_objects": {
+    "model": 0.32530152797698975,
+    "height": 0.3242119550704956,
+    "true_feature": 1.0,
+    "near": 0.11315436661243439,
+    "near_same_height": 0.14889535307884216
+   },
+   "name_objects": {
+    "model": 0.13466183574879226,
+    "height": 0.004830917874396135,
+    "true_feature": 0.6307367149758454,
+    "near": 0.13405797101449277,
+    "near_same_height": 0.16394927536231885
+   }
+  },
+  {
+   "room": "6bde6081-9162-246f-8c4e-ffaf709d17b1",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 10,
+   "new_voxels": 13970,
+   "object_voxels": 1590,
+   "occupied_frac": 0.3677881173944166,
+   "occ_iou": {
+    "model": 0.49346365302382406,
+    "height": 0.3824251726784344,
+    "near": 0.3541312959818902,
+    "near_same_height": 0.3708996427411497
+   },
+   "occ_auc": {
+    "model": 0.8311373527242315,
+    "height": 0.7180918845480676,
+    "near": 0.6343154920569104,
+    "near_same_height": 0.6645209077292806
+   },
+   "cos": {
+    "model": 0.4112987816333771,
+    "height": 0.37001779675483704,
+    "true_feature": 1.0,
+    "near": 0.28624826669692993,
+    "near_same_height": 0.31080228090286255
+   },
+   "cos_objects": {
+    "model": 0.402639776468277,
+    "height": 0.3402770161628723,
+    "true_feature": 1.0,
+    "near": 0.35531535744667053,
+    "near_same_height": 0.3948664367198944
+   },
+   "name_objects": {
+    "model": 0.28364779874213836,
+    "height": 0.07987421383647798,
+    "true_feature": 0.459748427672956,
+    "near": 0.330188679245283,
+    "near_same_height": 0.33584905660377357
+   }
+  },
+  {
+   "room": "280d8ebb-6cc6-2788-9153-98959a2da801",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 14291,
+   "object_voxels": 1424,
+   "occupied_frac": 0.4252326639143517,
+   "occ_iou": {
+    "model": 0.5707147512491854,
+    "height": 0.4385357035251582,
+    "near": 0.4504547065076178,
+    "near_same_height": 0.4491137457448057
+   },
+   "occ_auc": {
+    "model": 0.8528528394972097,
+    "height": 0.7237775770157502,
+    "near": 0.6683228331934796,
+    "near_same_height": 0.6661448349781409
+   },
+   "cos": {
+    "model": 0.3230779469013214,
+    "height": 0.3380862772464752,
+    "true_feature": 1.0,
+    "near": 0.3093913495540619,
+    "near_same_height": 0.2904590368270874
+   },
+   "cos_objects": {
+    "model": 0.33431732654571533,
+    "height": 0.3004392683506012,
+    "true_feature": 1.0,
+    "near": 0.32487115263938904,
+    "near_same_height": 0.3445638120174408
+   },
+   "name_objects": {
+    "model": 0.11446629213483146,
+    "height": 0.037219101123595506,
+    "true_feature": 0.45786516853932585,
+    "near": 0.17345505617977527,
+    "near_same_height": 0.15941011235955055
+   }
+  },
+  {
+   "room": "1d233fe8-e280-2b1a-8fac-c3646a1cd64a",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 8600,
+   "object_voxels": 623,
+   "occupied_frac": 0.5908139534883721,
+   "occ_iou": {
+    "model": 0.6294804671768023,
+    "height": 0.5798502053636144,
+    "near": 0.39632795188350745,
+    "near_same_height": 0.3770982217051687
+   },
+   "occ_auc": {
+    "model": 0.7162389019397554,
+    "height": 0.668423542029187,
+    "near": 0.5706480282285737,
+    "near_same_height": 0.590290490977117
+   },
+   "cos": {
+    "model": 0.40133169293403625,
+    "height": 0.31788069009780884,
+    "true_feature": 1.0,
+    "near": 0.3006935715675354,
+    "near_same_height": 0.30387982726097107
+   },
+   "cos_objects": {
+    "model": 0.3476805090904236,
+    "height": 0.22653290629386902,
+    "true_feature": 1.0,
+    "near": 0.2680417597293854,
+    "near_same_height": 0.27363574504852295
+   },
+   "name_objects": {
+    "model": 0.08828250401284109,
+    "height": 0.0,
+    "true_feature": 0.3290529695024077,
+    "near": 0.04975922953451043,
+    "near_same_height": 0.05457463884430177
+   }
+  },
+  {
+   "room": "4138582f-a238-2435-8332-6902542c2823",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 9546,
+   "object_voxels": 1001,
+   "occupied_frac": 0.4226901319924576,
+   "occ_iou": {
+    "model": 0.527917282127031,
+    "height": 0.4180346300876996,
+    "near": 0.3583138173302108,
+    "near_same_height": 0.3241704300019635
+   },
+   "occ_auc": {
+    "model": 0.8042352604692607,
+    "height": 0.6409674961218714,
+    "near": 0.6287068984707166,
+    "near_same_height": 0.608595043775241
+   },
+   "cos": {
+    "model": 0.3573693633079529,
+    "height": 0.35179775953292847,
+    "true_feature": 1.0,
+    "near": 0.2823525071144104,
+    "near_same_height": 0.2845904529094696
+   },
+   "cos_objects": {
+    "model": 0.3437236547470093,
+    "height": 0.32946455478668213,
+    "true_feature": 1.0,
+    "near": 0.29623404145240784,
+    "near_same_height": 0.28691986203193665
+   },
+   "name_objects": {
+    "model": 0.15084915084915085,
+    "height": 0.07992007992007992,
+    "true_feature": 0.15184815184815184,
+    "near": 0.12187812187812187,
+    "near_same_height": 0.07992007992007992
+   }
+  },
+  {
+   "room": "43b8cae1-6678-2e38-9865-c19c07c25015",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 12827,
+   "object_voxels": 2067,
+   "occupied_frac": 0.48109456614952834,
+   "occ_iou": {
+    "model": 0.5767082590612003,
+    "height": 0.4806144842721288,
+    "near": 0.4268112370625924,
+    "near_same_height": 0.4211714387549008
+   },
+   "occ_auc": {
+    "model": 0.8180917007318662,
+    "height": 0.6759414236331851,
+    "near": 0.6345588649179474,
+    "near_same_height": 0.6185106427941488
+   },
+   "cos": {
+    "model": 0.3857351839542389,
+    "height": 0.37456780672073364,
+    "true_feature": 1.0,
+    "near": 0.2791265845298767,
+    "near_same_height": 0.30646422505378723
+   },
+   "cos_objects": {
+    "model": 0.33860450983047485,
+    "height": 0.2886936366558075,
+    "true_feature": 1.0,
+    "near": 0.33405807614326477,
+    "near_same_height": 0.34360331296920776
+   },
+   "name_objects": {
+    "model": 0.185292694726657,
+    "height": 0.10256410256410256,
+    "true_feature": 0.4968553459119497,
+    "near": 0.26898887276245764,
+    "near_same_height": 0.2539912917271408
+   }
+  },
+  {
+   "room": "4a9a43d2-7736-2874-874d-d0fad0570e19",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 4718,
+   "object_voxels": 923,
+   "occupied_frac": 0.5587113183552352,
+   "occ_iou": {
+    "model": 0.6331152491192753,
+    "height": 0.5415921288014311,
+    "near": 0.5381784728610856,
+    "near_same_height": 0.5334709525213801
+   },
+   "occ_auc": {
+    "model": 0.7857457300745315,
+    "height": 0.5137666558797934,
+    "near": 0.6827946820714879,
+    "near_same_height": 0.6618174933930402
+   },
+   "cos": {
+    "model": 0.3982357680797577,
+    "height": 0.3000229299068451,
+    "true_feature": 1.0,
+    "near": 0.352008581161499,
+    "near_same_height": 0.347716361284256
+   },
+   "cos_objects": {
+    "model": 0.365145206451416,
+    "height": 0.21859030425548553,
+    "true_feature": 1.0,
+    "near": 0.35147297382354736,
+    "near_same_height": 0.34291601181030273
+   },
+   "name_objects": {
+    "model": 0.27518959913326113,
+    "height": 0.0,
+    "true_feature": 0.5417118093174431,
+    "near": 0.1722643553629469,
+    "near_same_height": 0.2221018418201517
+   }
+  },
+  {
+   "room": "ddc73797-765b-241a-9e2c-097c5989baf6",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 15135,
+   "object_voxels": 3123,
+   "occupied_frac": 0.45074331020812686,
+   "occ_iou": {
+    "model": 0.512735632183908,
+    "height": 0.4545265059403877,
+    "near": 0.38415621205989475,
+    "near_same_height": 0.41786355475763015
+   },
+   "occ_auc": {
+    "model": 0.7688505247438755,
+    "height": 0.6520237964626654,
+    "near": 0.594121450534555,
+    "near_same_height": 0.6472337622532489
+   },
+   "cos": {
+    "model": 0.40237298607826233,
+    "height": 0.36974671483039856,
+    "true_feature": 1.0,
+    "near": 0.25317448377609253,
+    "near_same_height": 0.24981917440891266
+   },
+   "cos_objects": {
+    "model": 0.4064999222755432,
+    "height": 0.351033478975296,
+    "true_feature": 1.0,
+    "near": 0.24702952802181244,
+    "near_same_height": 0.2521063983440399
+   },
+   "name_objects": {
+    "model": 0.3227665706051873,
+    "height": 0.11911623439000961,
+    "true_feature": 0.6663464617355107,
+    "near": 0.1578610310598783,
+    "near_same_height": 0.1552993916106308
+   }
+  },
+  {
+   "room": "742e8f15-be0a-294e-9ebb-6c72dbcb9662",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 10974,
+   "object_voxels": 1209,
+   "occupied_frac": 0.4948970293420813,
+   "occ_iou": {
+    "model": 0.611986986986987,
+    "height": 0.4972605327791423,
+    "near": 0.4642006445285134,
+    "near_same_height": 0.4590796788140828
+   },
+   "occ_auc": {
+    "model": 0.8338904790597326,
+    "height": 0.6756448048007387,
+    "near": 0.6511204993696359,
+    "near_same_height": 0.6794434652659329
+   },
+   "cos": {
+    "model": 0.37713438272476196,
+    "height": 0.36386746168136597,
+    "true_feature": 1.0,
+    "near": 0.25728631019592285,
+    "near_same_height": 0.272786021232605
+   },
+   "cos_objects": {
+    "model": 0.36030542850494385,
+    "height": 0.29956719279289246,
+    "true_feature": 1.0,
+    "near": 0.220381498336792,
+    "near_same_height": 0.24573351442813873
+   },
+   "name_objects": {
+    "model": 0.13978494623655913,
+    "height": 0.0,
+    "true_feature": 0.7038875103391232,
+    "near": 0.14722911497105046,
+    "near_same_height": 0.15301902398676592
+   }
+  },
+  {
+   "room": "fcf66d7b-622d-291c-86b8-7db96aebcee3",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 5906,
+   "object_voxels": 964,
+   "occupied_frac": 0.6168303420250593,
+   "occ_iou": {
+    "model": 0.6666666666666666,
+    "height": 0.6133689839572193,
+    "near": 0.4747426382571223,
+    "near_same_height": 0.40361881785283477
+   },
+   "occ_auc": {
+    "model": 0.7939441363523942,
+    "height": 0.7192374579229849,
+    "near": 0.6541808217237303,
+    "near_same_height": 0.6187037313553229
+   },
+   "cos": {
+    "model": 0.43099817633628845,
+    "height": 0.30213218927383423,
+    "true_feature": 1.0,
+    "near": 0.3276112973690033,
+    "near_same_height": 0.3275607228279114
+   },
+   "cos_objects": {
+    "model": 0.4257071912288666,
+    "height": 0.234645277261734,
+    "true_feature": 1.0,
+    "near": 0.35169458389282227,
+    "near_same_height": 0.3603103458881378
+   },
+   "name_objects": {
+    "model": 0.3796680497925311,
+    "height": 0.0,
+    "true_feature": 0.7520746887966805,
+    "near": 0.28112033195020747,
+    "near_same_height": 0.3091286307053942
+   }
+  },
+  {
+   "room": "75c25975-9ca2-2844-9769-84677f46d4cf",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 10411,
+   "object_voxels": 2331,
+   "occupied_frac": 0.45644030352511766,
+   "occ_iou": {
+    "model": 0.5569073155114455,
+    "height": 0.4523438312025777,
+    "near": 0.3134386580846499,
+    "near_same_height": 0.32567929582854954
+   },
+   "occ_auc": {
+    "model": 0.8173903247292981,
+    "height": 0.6595757078947572,
+    "near": 0.6359536379581883,
+    "near_same_height": 0.6372023007360523
+   },
+   "cos": {
+    "model": 0.3655466139316559,
+    "height": 0.3667117655277252,
+    "true_feature": 1.0,
+    "near": 0.21111129224300385,
+    "near_same_height": 0.2551262676715851
+   },
+   "cos_objects": {
+    "model": 0.38347989320755005,
+    "height": 0.37350526452064514,
+    "true_feature": 1.0,
+    "near": 0.24412201344966888,
+    "near_same_height": 0.2704440951347351
+   },
+   "name_objects": {
+    "model": 0.19047619047619047,
+    "height": 0.0,
+    "true_feature": 0.6580866580866581,
+    "near": 0.12483912483912483,
+    "near_same_height": 0.1317031317031317
+   }
+  },
+  {
+   "room": "5341b79f-8a66-2cdd-84d5-6dba6525dd75",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 14,
+   "new_voxels": 5519,
+   "object_voxels": 647,
+   "occupied_frac": 0.5856133357492299,
+   "occ_iou": {
+    "model": 0.6137778670415747,
+    "height": 0.5578967350037966,
+    "near": 0.421810197609173,
+    "near_same_height": 0.43431699190861495
+   },
+   "occ_auc": {
+    "model": 0.7007212527111916,
+    "height": 0.5936874288379865,
+    "near": 0.5779318073095023,
+    "near_same_height": 0.5702647091611217
+   },
+   "cos": {
+    "model": 0.37475699186325073,
+    "height": 0.2712811231613159,
+    "true_feature": 1.0,
+    "near": 0.2873905599117279,
+    "near_same_height": 0.2971406579017639
+   },
+   "cos_objects": {
+    "model": 0.3716338276863098,
+    "height": 0.24997113645076752,
+    "true_feature": 1.0,
+    "near": 0.24940162897109985,
+    "near_same_height": 0.24100598692893982
+   },
+   "name_objects": {
+    "model": 0.10973724884080371,
+    "height": 0.0,
+    "true_feature": 0.6800618238021638,
+    "near": 0.061823802163833076,
+    "near_same_height": 0.05564142194744977
+   }
+  },
+  {
+   "room": "321c8680-a5a8-2a84-85c2-816a26d59516",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 8207,
+   "object_voxels": 1247,
+   "occupied_frac": 0.5447788473254539,
+   "occ_iou": {
+    "model": 0.5961802902979374,
+    "height": 0.5430978613091381,
+    "near": 0.34193907875185736,
+    "near_same_height": 0.3816416269695859
+   },
+   "occ_auc": {
+    "model": 0.7654519166342985,
+    "height": 0.6349126502605178,
+    "near": 0.5836928454465298,
+    "near_same_height": 0.6008525019911809
+   },
+   "cos": {
+    "model": 0.4056141674518585,
+    "height": 0.3016746938228607,
+    "true_feature": 1.0,
+    "near": 0.3381294012069702,
+    "near_same_height": 0.346869558095932
+   },
+   "cos_objects": {
+    "model": 0.4327501654624939,
+    "height": 0.2767356038093567,
+    "true_feature": 1.0,
+    "near": 0.3798484802246094,
+    "near_same_height": 0.370847225189209
+   },
+   "name_objects": {
+    "model": 0.2453889334402566,
+    "height": 0.0,
+    "true_feature": 0.5894145950280674,
+    "near": 0.27586206896551724,
+    "near_same_height": 0.2822774659182037
+   }
+  },
+  {
+   "room": "c92fb5b5-f771-2064-8570-dbe16cb33764",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 4513,
+   "object_voxels": 394,
+   "occupied_frac": 0.6705074230002216,
+   "occ_iou": {
+    "model": 0.6985681989449887,
+    "height": 0.6384667725107734,
+    "near": 0.42208955223880595,
+    "near_same_height": 0.4579519450800915
+   },
+   "occ_auc": {
+    "model": 0.7535742684672759,
+    "height": 0.5743881429316245,
+    "near": 0.6246975883966395,
+    "near_same_height": 0.6065043329921225
+   },
+   "cos": {
+    "model": 0.4767541289329529,
+    "height": 0.2107706516981125,
+    "true_feature": 1.0,
+    "near": 0.44911661744117737,
+    "near_same_height": 0.46420666575431824
+   },
+   "cos_objects": {
+    "model": 0.4173724055290222,
+    "height": 0.26057565212249756,
+    "true_feature": 1.0,
+    "near": 0.33557701110839844,
+    "near_same_height": 0.3472217321395874
+   },
+   "name_objects": {
+    "model": 0.35786802030456855,
+    "height": 0.0,
+    "true_feature": 0.6142131979695431,
+    "near": 0.34517766497461927,
+    "near_same_height": 0.34517766497461927
+   }
+  },
+  {
+   "room": "10b17940-3938-2467-8a7a-958300ba83d3",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 10,
+   "new_voxels": 16669,
+   "object_voxels": 1698,
+   "occupied_frac": 0.4233607294978703,
+   "occ_iou": {
+    "model": 0.587903539478802,
+    "height": 0.42586690464048954,
+    "near": 0.2914300464636035,
+    "near_same_height": 0.29304075235109717
+   },
+   "occ_auc": {
+    "model": 0.8566003931130677,
+    "height": 0.7137568742746406,
+    "near": 0.6240383430895123,
+    "near_same_height": 0.6178274659155861
+   },
+   "cos": {
+    "model": 0.3984241485595703,
+    "height": 0.415965735912323,
+    "true_feature": 1.0,
+    "near": 0.15525107085704803,
+    "near_same_height": 0.22253091633319855
+   },
+   "cos_objects": {
+    "model": 0.33218538761138916,
+    "height": 0.3619646430015564,
+    "true_feature": 1.0,
+    "near": 0.13390129804611206,
+    "near_same_height": 0.1825505793094635
+   },
+   "name_objects": {
+    "model": 0.1425206124852768,
+    "height": 0.14016489988221437,
+    "true_feature": 0.5671378091872792,
+    "near": 0.12779740871613662,
+    "near_same_height": 0.11896348645465253
+   }
+  },
+  {
+   "room": "c7895f27-339c-2d13-836b-c12dca280261",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 21947,
+   "object_voxels": 4495,
+   "occupied_frac": 0.4202396682917939,
+   "occ_iou": {
+    "model": 0.49987362567926197,
+    "height": 0.43820499047805067,
+    "near": 0.34883318928262746,
+    "near_same_height": 0.3640590809628009
+   },
+   "occ_auc": {
+    "model": 0.7831571286032557,
+    "height": 0.7291424968052922,
+    "near": 0.6265735370102278,
+    "near_same_height": 0.6478984913030083
+   },
+   "cos": {
+    "model": 0.39089444279670715,
+    "height": 0.38952186703681946,
+    "true_feature": 1.0,
+    "near": 0.33941763639450073,
+    "near_same_height": 0.39269012212753296
+   },
+   "cos_objects": {
+    "model": 0.3642462193965912,
+    "height": 0.35455015301704407,
+    "true_feature": 1.0,
+    "near": 0.3529314398765564,
+    "near_same_height": 0.40060168504714966
+   },
+   "name_objects": {
+    "model": 0.18798665183537264,
+    "height": 0.10100111234705228,
+    "true_feature": 0.5152391546162403,
+    "near": 0.22981090100111234,
+    "near_same_height": 0.23292547274749723
+   }
+  },
+  {
+   "room": "38770ca1-86d7-27b8-8619-ab66f67d9adf",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 10182,
+   "object_voxels": 1048,
+   "occupied_frac": 0.46798271459438223,
+   "occ_iou": {
+    "model": 0.5557851239669421,
+    "height": 0.47129814251233076,
+    "near": 0.35848007414272476,
+    "near_same_height": 0.3943760984182777
+   },
+   "occ_auc": {
+    "model": 0.7913232234380863,
+    "height": 0.6800519951859609,
+    "near": 0.6447878225655078,
+    "near_same_height": 0.6500875852147093
+   },
+   "cos": {
+    "model": 0.36998942494392395,
+    "height": 0.31364959478378296,
+    "true_feature": 1.0,
+    "near": 0.30392777919769287,
+    "near_same_height": 0.3504449427127838
+   },
+   "cos_objects": {
+    "model": 0.33130353689193726,
+    "height": 0.19587057828903198,
+    "true_feature": 1.0,
+    "near": 0.2953067719936371,
+    "near_same_height": 0.34676989912986755
+   },
+   "name_objects": {
+    "model": 0.21278625954198474,
+    "height": 0.0019083969465648854,
+    "true_feature": 0.7604961832061069,
+    "near": 0.21946564885496184,
+    "near_same_height": 0.2452290076335878
+   }
+  },
+  {
+   "room": "137a8158-1db5-2cc0-8003-31c12610471e",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 7487,
+   "object_voxels": 1141,
+   "occupied_frac": 0.4363563510084146,
+   "occ_iou": {
+    "model": 0.5189942112879884,
+    "height": 0.4327527127355797,
+    "near": 0.4746024734982332,
+    "near_same_height": 0.4836132732486686
+   },
+   "occ_auc": {
+    "model": 0.8088478131886145,
+    "height": 0.6827424757411832,
+    "near": 0.6794874277748039,
+    "near_same_height": 0.6699899686220238
+   },
+   "cos": {
+    "model": 0.3372654318809509,
+    "height": 0.3648744821548462,
+    "true_feature": 1.0,
+    "near": 0.26054003834724426,
+    "near_same_height": 0.2775218188762665
+   },
+   "cos_objects": {
+    "model": 0.31197819113731384,
+    "height": 0.3120303750038147,
+    "true_feature": 1.0,
+    "near": 0.24769261479377747,
+    "near_same_height": 0.2478991597890854
+   },
+   "name_objects": {
+    "model": 0.15425065731814197,
+    "height": 0.0,
+    "true_feature": 0.4548641542506573,
+    "near": 0.16652059596844873,
+    "near_same_height": 0.15337423312883436
+   }
+  },
+  {
+   "room": "d7d40d4e-7a5d-2b36-97e7-34324c52ac42",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 9,
+   "new_voxels": 11403,
+   "object_voxels": 48,
+   "occupied_frac": 0.4065596772779093,
+   "occ_iou": {
+    "model": 0.4544404665665781,
+    "height": 0.4219570405727924,
+    "near": 0.40403274711946635,
+    "near_same_height": 0.40394912985274434
+   },
+   "occ_auc": {
+    "model": 0.7556127137316773,
+    "height": 0.7348346981041453,
+    "near": 0.6426040516881844,
+    "near_same_height": 0.6613438522454489
+   },
+   "cos": {
+    "model": 0.3258304297924042,
+    "height": 0.3755449056625366,
+    "true_feature": 1.0,
+    "near": 0.36687713861465454,
+    "near_same_height": 0.3977886438369751
+   },
+   "cos_objects": {
+    "model": 0.2768288552761078,
+    "height": 0.1794852465391159,
+    "true_feature": 1.0,
+    "near": 0.3742459714412689,
+    "near_same_height": 0.4308032989501953
+   },
+   "name_objects": {
+    "model": 0.020833333333333332,
+    "height": 0.0,
+    "true_feature": 0.9583333333333334,
+    "near": 0.1875,
+    "near_same_height": 0.25
+   }
+  },
+  {
+   "room": "1d234022-e280-2b1a-8cec-e9787bb0d7b2",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 6956,
+   "object_voxels": 340,
+   "occupied_frac": 0.5596607245543416,
+   "occ_iou": {
+    "model": 0.5534506089309879,
+    "height": 0.5526157546602526,
+    "near": 0.32494432071269486,
+    "near_same_height": 0.30032021957913996
+   },
+   "occ_auc": {
+    "model": 0.6646349261618689,
+    "height": 0.6438353947192862,
+    "near": 0.58993414181963,
+    "near_same_height": 0.5904446976537493
+   },
+   "cos": {
+    "model": 0.3567947447299957,
+    "height": 0.3141244351863861,
+    "true_feature": 1.0,
+    "near": 0.22185374796390533,
+    "near_same_height": 0.2059870958328247
+   },
+   "cos_objects": {
+    "model": 0.3179183006286621,
+    "height": 0.2090386301279068,
+    "true_feature": 1.0,
+    "near": 0.15902788937091827,
+    "near_same_height": 0.16515399515628815
+   },
+   "name_objects": {
+    "model": 0.19411764705882353,
+    "height": 0.0,
+    "true_feature": 0.6264705882352941,
+    "near": 0.08235294117647059,
+    "near_same_height": 0.11176470588235295
+   }
+  },
+  {
+   "room": "b05fdd8a-fca0-2d4f-8ac5-f6ae697787f5",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 12339,
+   "object_voxels": 2523,
+   "occupied_frac": 0.43804198071156497,
+   "occ_iou": {
+    "model": 0.49966960352422907,
+    "height": 0.4389968760846928,
+    "near": 0.3932301996562211,
+    "near_same_height": 0.3949478748997594
+   },
+   "occ_auc": {
+    "model": 0.7897883093323144,
+    "height": 0.5972179345524753,
+    "near": 0.6195055961761309,
+    "near_same_height": 0.6235887488936922
+   },
+   "cos": {
+    "model": 0.3900817334651947,
+    "height": 0.3943524658679962,
+    "true_feature": 1.0,
+    "near": 0.26705679297447205,
+    "near_same_height": 0.2856152057647705
+   },
+   "cos_objects": {
+    "model": 0.371436208486557,
+    "height": 0.33965936303138733,
+    "true_feature": 1.0,
+    "near": 0.24860356748104095,
+    "near_same_height": 0.2602570652961731
+   },
+   "name_objects": {
+    "model": 0.16250495441934204,
+    "height": 0.0047562425683709865,
+    "true_feature": 0.5640110978993262,
+    "near": 0.19104240982956797,
+    "near_same_height": 0.21759809750297265
+   }
+  },
+  {
+   "room": "5341b7e3-8a66-2cdd-8709-66a2159f0017",
+   "frames_seen": 1,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 9573,
+   "object_voxels": 1828,
+   "occupied_frac": 0.5153034576412828,
+   "occ_iou": {
+    "model": 0.6057797164667393,
+    "height": 0.5107186493391092,
+    "near": 0.42740025505556567,
+    "near_same_height": 0.4241796200345423
+   },
+   "occ_auc": {
+    "model": 0.8289387053761788,
+    "height": 0.6437950650789546,
+    "near": 0.6778725438112081,
+    "near_same_height": 0.6565866009702427
+   },
+   "cos": {
+    "model": 0.40278857946395874,
+    "height": 0.3736959993839264,
+    "true_feature": 1.0,
+    "near": 0.2311244159936905,
+    "near_same_height": 0.24024654924869537
+   },
+   "cos_objects": {
+    "model": 0.3728564977645874,
+    "height": 0.3297152519226074,
+    "true_feature": 1.0,
+    "near": 0.19298222661018372,
+    "near_same_height": 0.20395758748054504
+   },
+   "name_objects": {
+    "model": 0.22428884026258206,
+    "height": 0.019693654266958426,
+    "true_feature": 0.687636761487965,
+    "near": 0.2100656455142232,
+    "near_same_height": 0.20787746170678337
+   }
+  },
+  {
+   "room": "0cac7584-8d6f-2d13-8df8-c05e4307b418",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 15624,
+   "object_voxels": 2198,
+   "occupied_frac": 0.4191628264208909,
+   "occ_iou": {
+    "model": 0.5797157126392624,
+    "height": 0.42299698290311766,
+    "near": 0.44393992315752706,
+    "near_same_height": 0.4349720670391061
+   },
+   "occ_auc": {
+    "model": 0.8626370059652032,
+    "height": 0.6536172788561079,
+    "near": 0.6787164528304745,
+    "near_same_height": 0.6649344483859121
+   },
+   "cos": {
+    "model": 0.4238118827342987,
+    "height": 0.41484320163726807,
+    "true_feature": 1.0,
+    "near": 0.23588652908802032,
+    "near_same_height": 0.28106892108917236
+   },
+   "cos_objects": {
+    "model": 0.38710540533065796,
+    "height": 0.30598917603492737,
+    "true_feature": 1.0,
+    "near": 0.24961456656455994,
+    "near_same_height": 0.2851763665676117
+   },
+   "name_objects": {
+    "model": 0.22065514103730663,
+    "height": 0.0,
+    "true_feature": 0.7797998180163785,
+    "near": 0.2429481346678799,
+    "near_same_height": 0.21019108280254778
+   }
+  },
+  {
+   "room": "ab835fae-54c6-29a1-995e-b06cfc555786",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 5497,
+   "object_voxels": 447,
+   "occupied_frac": 0.5968710205566673,
+   "occ_iou": {
+    "model": 0.61402451275869,
+    "height": 0.5920878288851031,
+    "near": 0.3423202614379085,
+    "near_same_height": 0.3780359028511088
+   },
+   "occ_auc": {
+    "model": 0.7416043801033627,
+    "height": 0.6171513703777465,
+    "near": 0.6033354303356927,
+    "near_same_height": 0.6038308437046467
+   },
+   "cos": {
+    "model": 0.46411073207855225,
+    "height": 0.29524365067481995,
+    "true_feature": 1.0,
+    "near": 0.40575405955314636,
+    "near_same_height": 0.415743350982666
+   },
+   "cos_objects": {
+    "model": 0.4355625808238983,
+    "height": 0.18645568192005157,
+    "true_feature": 1.0,
+    "near": 0.38761577010154724,
+    "near_same_height": 0.3787258267402649
+   },
+   "name_objects": {
+    "model": 0.4272930648769575,
+    "height": 0.0,
+    "true_feature": 0.883668903803132,
+    "near": 0.49440715883668906,
+    "near_same_height": 0.4429530201342282
+   }
+  },
+  {
+   "room": "4238490c-60a7-271e-9f38-3c651e3b3912",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 4235,
+   "object_voxels": 657,
+   "occupied_frac": 0.6613931523022432,
+   "occ_iou": {
+    "model": 0.6382488479262672,
+    "height": 0.6424361493123772,
+    "near": 0.42430086788813887,
+    "near_same_height": 0.5069823922282939
+   },
+   "occ_auc": {
+    "model": 0.7705969724899008,
+    "height": 0.6356526385027862,
+    "near": 0.6275408712867541,
+    "near_same_height": 0.6262110264465222
+   },
+   "cos": {
+    "model": 0.35801124572753906,
+    "height": 0.2550707459449768,
+    "true_feature": 1.0,
+    "near": 0.3050435483455658,
+    "near_same_height": 0.29992786049842834
+   },
+   "cos_objects": {
+    "model": 0.34546056389808655,
+    "height": 0.21853214502334595,
+    "true_feature": 1.0,
+    "near": 0.3174954950809479,
+    "near_same_height": 0.3088320791721344
+   },
+   "name_objects": {
+    "model": 0.1628614916286149,
+    "height": 0.0,
+    "true_feature": 0.5403348554033486,
+    "near": 0.243531202435312,
+    "near_same_height": 0.2343987823439878
+   }
+  },
+  {
+   "room": "6bde60cb-9162-246f-8cf5-d04f7426e56f",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 8404,
+   "object_voxels": 1287,
+   "occupied_frac": 0.3944550214183722,
+   "occ_iou": {
+    "model": 0.6120269328999304,
+    "height": 0.40523292916400766,
+    "near": 0.4777821470703893,
+    "near_same_height": 0.475453446191052
+   },
+   "occ_auc": {
+    "model": 0.8986715202428447,
+    "height": 0.750954251132259,
+    "near": 0.6925130860724356,
+    "near_same_height": 0.715964993552177
+   },
+   "cos": {
+    "model": 0.4527565538883209,
+    "height": 0.3420139253139496,
+    "true_feature": 1.0,
+    "near": 0.34096619486808777,
+    "near_same_height": 0.38505515456199646
+   },
+   "cos_objects": {
+    "model": 0.4852904677391052,
+    "height": 0.34034478664398193,
+    "true_feature": 1.0,
+    "near": 0.41041436791419983,
+    "near_same_height": 0.4880983829498291
+   },
+   "name_objects": {
+    "model": 0.24397824397824397,
+    "height": 0.0979020979020979,
+    "true_feature": 0.5337995337995338,
+    "near": 0.3084693084693085,
+    "near_same_height": 0.38073038073038074
+   }
+  },
+  {
+   "room": "b1f23308-d255-2761-94da-981d962c6bf8",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 7653,
+   "object_voxels": 312,
+   "occupied_frac": 0.30341042728341827,
+   "occ_iou": {
+    "model": 0.44738527214514406,
+    "height": 0.3125,
+    "near": 0.3547896604156107,
+    "near_same_height": 0.5729402872260015
+   },
+   "occ_auc": {
+    "model": 0.9000181523214856,
+    "height": 0.8352945838222827,
+    "near": 0.6491476164232703,
+    "near_same_height": 0.7960544269125495
+   },
+   "cos": {
+    "model": 0.41602152585983276,
+    "height": 0.3427134156227112,
+    "true_feature": 1.0,
+    "near": 0.43695157766342163,
+    "near_same_height": 0.46092119812965393
+   },
+   "cos_objects": {
+    "model": 0.45836731791496277,
+    "height": 0.40881845355033875,
+    "true_feature": 1.0,
+    "near": 0.3181350529193878,
+    "near_same_height": 0.4330365061759949
+   },
+   "name_objects": {
+    "model": 0.5608974358974359,
+    "height": 0.32371794871794873,
+    "true_feature": 0.9423076923076923,
+    "near": 0.40064102564102566,
+    "near_same_height": 0.4519230769230769
+   }
+  },
+  {
+   "room": "4d3d82b0-8cf4-2e04-80a8-c955ea964c2f",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 8473,
+   "object_voxels": 1271,
+   "occupied_frac": 0.593768440930013,
+   "occ_iou": {
+    "model": 0.6431462493254182,
+    "height": 0.5830034636318654,
+    "near": 0.39453386988598255,
+    "near_same_height": 0.44182365046699384
+   },
+   "occ_auc": {
+    "model": 0.7483968656387343,
+    "height": 0.6401317063722641,
+    "near": 0.5983184615638706,
+    "near_same_height": 0.5905702483070967
+   },
+   "cos": {
+    "model": 0.41646042466163635,
+    "height": 0.29758507013320923,
+    "true_feature": 1.0,
+    "near": 0.3279257118701935,
+    "near_same_height": 0.3373095691204071
+   },
+   "cos_objects": {
+    "model": 0.4035423696041107,
+    "height": 0.17732329666614532,
+    "true_feature": 1.0,
+    "near": 0.33074143528938293,
+    "near_same_height": 0.3377477526664734
+   },
+   "name_objects": {
+    "model": 0.3941778127458694,
+    "height": 0.0,
+    "true_feature": 0.9016522423288749,
+    "near": 0.3422501966955153,
+    "near_same_height": 0.37214791502753736
+   }
+  },
+  {
+   "room": "e61b0e04-bada-2f31-82d6-72831a602ba7",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 23844,
+   "object_voxels": 3601,
+   "occupied_frac": 0.4229575574568025,
+   "occ_iou": {
+    "model": 0.5337849884114816,
+    "height": 0.43329573652154296,
+    "near": 0.3492862509391435,
+    "near_same_height": 0.33941071137880513
+   },
+   "occ_auc": {
+    "model": 0.8238433667053392,
+    "height": 0.717061211982472,
+    "near": 0.6132948108099109,
+    "near_same_height": 0.6267586766932703
+   },
+   "cos": {
+    "model": 0.376596063375473,
+    "height": 0.3498430848121643,
+    "true_feature": 1.0,
+    "near": 0.2303592562675476,
+    "near_same_height": 0.24132178723812103
+   },
+   "cos_objects": {
+    "model": 0.34372395277023315,
+    "height": 0.3008445203304291,
+    "true_feature": 1.0,
+    "near": 0.23413386940956116,
+    "near_same_height": 0.2455817013978958
+   },
+   "name_objects": {
+    "model": 0.21216328797556233,
+    "height": 0.085254096084421,
+    "true_feature": 0.677311857817273,
+    "near": 0.1532907525687309,
+    "near_same_height": 0.16745348514301583
+   }
+  },
+  {
+   "room": "c7895f7c-339c-2d13-819f-3bb0b26c91f6",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 15,
+   "new_voxels": 6830,
+   "object_voxels": 1011,
+   "occupied_frac": 0.4997071742313324,
+   "occ_iou": {
+    "model": 0.5737202595529921,
+    "height": 0.4821917808219178,
+    "near": 0.35078073455025294,
+    "near_same_height": 0.3612681744749596
+   },
+   "occ_auc": {
+    "model": 0.8000305859407054,
+    "height": 0.5396236703111696,
+    "near": 0.5677303662827174,
+    "near_same_height": 0.5368885995214805
+   },
+   "cos": {
+    "model": 0.38294219970703125,
+    "height": 0.37600353360176086,
+    "true_feature": 1.0,
+    "near": 0.2736285328865051,
+    "near_same_height": 0.29661235213279724
+   },
+   "cos_objects": {
+    "model": 0.3709929287433624,
+    "height": 0.3203030228614807,
+    "true_feature": 1.0,
+    "near": 0.30340322852134705,
+    "near_same_height": 0.3215864300727844
+   },
+   "name_objects": {
+    "model": 0.19782393669634027,
+    "height": 0.0,
+    "true_feature": 0.543026706231454,
+    "near": 0.1651829871414441,
+    "near_same_height": 0.1543026706231454
+   }
+  },
+  {
+   "room": "0cac75dc-8d6f-2d13-8d08-9c497bd6acdc",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 13752,
+   "object_voxels": 3314,
+   "occupied_frac": 0.4628417684700407,
+   "occ_iou": {
+    "model": 0.565041433802274,
+    "height": 0.45888862910139505,
+    "near": 0.40283722636663816,
+    "near_same_height": 0.3798996175908222
+   },
+   "occ_auc": {
+    "model": 0.8024585876272949,
+    "height": 0.6425270674124338,
+    "near": 0.6361109424413984,
+    "near_same_height": 0.6141490470031268
+   },
+   "cos": {
+    "model": 0.37609735131263733,
+    "height": 0.37365230917930603,
+    "true_feature": 1.0,
+    "near": 0.20432381331920624,
+    "near_same_height": 0.23103225231170654
+   },
+   "cos_objects": {
+    "model": 0.3539564907550812,
+    "height": 0.32600829005241394,
+    "true_feature": 1.0,
+    "near": 0.18650111556053162,
+    "near_same_height": 0.21115204691886902
+   },
+   "name_objects": {
+    "model": 0.1816535908267954,
+    "height": 0.004224502112251056,
+    "true_feature": 0.6041038020519011,
+    "near": 0.08026554013277007,
+    "near_same_height": 0.09837054918527459
+   }
+  },
+  {
+   "room": "6bde6081-9162-246f-8c4e-ffaf709d17b1",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 10,
+   "new_voxels": 12130,
+   "object_voxels": 1379,
+   "occupied_frac": 0.36018136850783183,
+   "occ_iou": {
+    "model": 0.496513249651325,
+    "height": 0.37675617997510225,
+    "near": 0.42526690391459077,
+    "near_same_height": 0.45569136745607336
+   },
+   "occ_auc": {
+    "model": 0.8349921105194381,
+    "height": 0.7193052933617741,
+    "near": 0.6840678057376105,
+    "near_same_height": 0.7172039927439723
+   },
+   "cos": {
+    "model": 0.413995623588562,
+    "height": 0.35954052209854126,
+    "true_feature": 1.0,
+    "near": 0.3106194734573364,
+    "near_same_height": 0.36696791648864746
+   },
+   "cos_objects": {
+    "model": 0.41025954484939575,
+    "height": 0.3366486430168152,
+    "true_feature": 1.0,
+    "near": 0.2985744774341583,
+    "near_same_height": 0.42231157422065735
+   },
+   "name_objects": {
+    "model": 0.31834662799129804,
+    "height": 0.08049311094996374,
+    "true_feature": 0.4503263234227701,
+    "near": 0.2726613488034808,
+    "near_same_height": 0.3509789702683104
+   }
+  },
+  {
+   "room": "280d8ebb-6cc6-2788-9153-98959a2da801",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 12844,
+   "object_voxels": 1326,
+   "occupied_frac": 0.42253192151977575,
+   "occ_iou": {
+    "model": 0.5661531224273786,
+    "height": 0.43413248684320443,
+    "near": 0.45816095022020553,
+    "near_same_height": 0.4452687569988802
+   },
+   "occ_auc": {
+    "model": 0.8553042715156508,
+    "height": 0.7221932796034111,
+    "near": 0.67701428639961,
+    "near_same_height": 0.6773240717946876
+   },
+   "cos": {
+    "model": 0.3530579209327698,
+    "height": 0.34294092655181885,
+    "true_feature": 1.0,
+    "near": 0.3214098811149597,
+    "near_same_height": 0.3161856234073639
+   },
+   "cos_objects": {
+    "model": 0.3788541257381439,
+    "height": 0.2975253164768219,
+    "true_feature": 1.0,
+    "near": 0.3474201560020447,
+    "near_same_height": 0.3694036602973938
+   },
+   "name_objects": {
+    "model": 0.13951734539969834,
+    "height": 0.033936651583710405,
+    "true_feature": 0.4803921568627451,
+    "near": 0.15233785822021115,
+    "near_same_height": 0.16214177978883862
+   }
+  },
+  {
+   "room": "1d233fe8-e280-2b1a-8fac-c3646a1cd64a",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 6887,
+   "object_voxels": 471,
+   "occupied_frac": 0.5786263975606215,
+   "occ_iou": {
+    "model": 0.6261261261261262,
+    "height": 0.5669030019610801,
+    "near": 0.37308096740273394,
+    "near_same_height": 0.38570822731128074
+   },
+   "occ_auc": {
+    "model": 0.7466363784937831,
+    "height": 0.6648736172085709,
+    "near": 0.5899175664773224,
+    "near_same_height": 0.6022832434171215
+   },
+   "cos": {
+    "model": 0.43834546208381653,
+    "height": 0.33387675881385803,
+    "true_feature": 1.0,
+    "near": 0.3416726887226105,
+    "near_same_height": 0.34934601187705994
+   },
+   "cos_objects": {
+    "model": 0.3927863836288452,
+    "height": 0.24239927530288696,
+    "true_feature": 1.0,
+    "near": 0.2915411591529846,
+    "near_same_height": 0.29365116357803345
+   },
+   "name_objects": {
+    "model": 0.1910828025477707,
+    "height": 0.0,
+    "true_feature": 0.34394904458598724,
+    "near": 0.09341825902335456,
+    "near_same_height": 0.10615711252653928
+   }
+  },
+  {
+   "room": "4138582f-a238-2435-8332-6902542c2823",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 9115,
+   "object_voxels": 936,
+   "occupied_frac": 0.41667580910586943,
+   "occ_iou": {
+    "model": 0.5127478753541076,
+    "height": 0.41228379809389337,
+    "near": 0.3531338720244595,
+    "near_same_height": 0.34790248188007905
+   },
+   "occ_auc": {
+    "model": 0.8037570232613048,
+    "height": 0.645416804207752,
+    "near": 0.6394315262291717,
+    "near_same_height": 0.6375321222190826
+   },
+   "cos": {
+    "model": 0.3690618872642517,
+    "height": 0.3549113869667053,
+    "true_feature": 1.0,
+    "near": 0.3073493242263794,
+    "near_same_height": 0.3165298104286194
+   },
+   "cos_objects": {
+    "model": 0.35200971364974976,
+    "height": 0.33201315999031067,
+    "true_feature": 1.0,
+    "near": 0.28842219710350037,
+    "near_same_height": 0.2855064570903778
+   },
+   "name_objects": {
+    "model": 0.16025641025641027,
+    "height": 0.0876068376068376,
+    "true_feature": 0.14957264957264957,
+    "near": 0.041666666666666664,
+    "near_same_height": 0.03632478632478633
+   }
+  },
+  {
+   "room": "43b8cae1-6678-2e38-9865-c19c07c25015",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 11858,
+   "object_voxels": 1843,
+   "occupied_frac": 0.47680890538033394,
+   "occ_iou": {
+    "model": 0.5913949759486905,
+    "height": 0.4762616493757693,
+    "near": 0.45427687113111986,
+    "near_same_height": 0.4563768115942029
+   },
+   "occ_auc": {
+    "model": 0.836996003354409,
+    "height": 0.676921412911373,
+    "near": 0.668367590132637,
+    "near_same_height": 0.678056331173311
+   },
+   "cos": {
+    "model": 0.3757774233818054,
+    "height": 0.3746640682220459,
+    "true_feature": 1.0,
+    "near": 0.2926066815853119,
+    "near_same_height": 0.31980594992637634
+   },
+   "cos_objects": {
+    "model": 0.3132871091365814,
+    "height": 0.2869598865509033,
+    "true_feature": 1.0,
+    "near": 0.25521227717399597,
+    "near_same_height": 0.2950477600097656
+   },
+   "name_objects": {
+    "model": 0.20510037981551818,
+    "height": 0.09712425393380358,
+    "true_feature": 0.5100379815518177,
+    "near": 0.15572436245252305,
+    "near_same_height": 0.11937059142702117
+   }
+  },
+  {
+   "room": "4a9a43d2-7736-2874-874d-d0fad0570e19",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 4197,
+   "object_voxels": 834,
+   "occupied_frac": 0.559208958780081,
+   "occ_iou": {
+    "model": 0.6401721664275466,
+    "height": 0.5409056792594445,
+    "near": 0.5250262513125656,
+    "near_same_height": 0.5261717413616148
+   },
+   "occ_auc": {
+    "model": 0.7936214143414825,
+    "height": 0.5098795472080516,
+    "near": 0.6817190432870022,
+    "near_same_height": 0.6719766464376605
+   },
+   "cos": {
+    "model": 0.3928936719894409,
+    "height": 0.2979954779148102,
+    "true_feature": 1.0,
+    "near": 0.361731618642807,
+    "near_same_height": 0.37124261260032654
+   },
+   "cos_objects": {
+    "model": 0.35898616909980774,
+    "height": 0.21374814212322235,
+    "true_feature": 1.0,
+    "near": 0.3504806160926819,
+    "near_same_height": 0.35088276863098145
+   },
+   "name_objects": {
+    "model": 0.328537170263789,
+    "height": 0.0,
+    "true_feature": 0.5335731414868106,
+    "near": 0.2170263788968825,
+    "near_same_height": 0.2841726618705036
+   }
+  },
+  {
+   "room": "ddc73797-765b-241a-9e2c-097c5989baf6",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 13928,
+   "object_voxels": 2808,
+   "occupied_frac": 0.44248994830557153,
+   "occ_iou": {
+    "model": 0.5164879222211085,
+    "height": 0.4473564611422512,
+    "near": 0.4073168019570777,
+    "near_same_height": 0.40098314606741575
+   },
+   "occ_auc": {
+    "model": 0.7787586722959513,
+    "height": 0.6500334181752037,
+    "near": 0.6149487537481172,
+    "near_same_height": 0.6246328885203736
+   },
+   "cos": {
+    "model": 0.4174017906188965,
+    "height": 0.3716365098953247,
+    "true_feature": 1.0,
+    "near": 0.2680111229419708,
+    "near_same_height": 0.2723032236099243
+   },
+   "cos_objects": {
+    "model": 0.42494040727615356,
+    "height": 0.3482712209224701,
+    "true_feature": 1.0,
+    "near": 0.2615147531032562,
+    "near_same_height": 0.27733293175697327
+   },
+   "name_objects": {
+    "model": 0.34116809116809116,
+    "height": 0.11431623931623931,
+    "true_feature": 0.6623931623931624,
+    "near": 0.14886039886039887,
+    "near_same_height": 0.15313390313390313
+   }
+  },
+  {
+   "room": "742e8f15-be0a-294e-9ebb-6c72dbcb9662",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 9726,
+   "object_voxels": 1105,
+   "occupied_frac": 0.4934196997738022,
+   "occ_iou": {
+    "model": 0.6186416595623757,
+    "height": 0.49557049845234286,
+    "near": 0.5074418604651163,
+    "near_same_height": 0.4762626262626263
+   },
+   "occ_auc": {
+    "model": 0.841999971832979,
+    "height": 0.6742100429978456,
+    "near": 0.6734623693040711,
+    "near_same_height": 0.678958364110174
+   },
+   "cos": {
+    "model": 0.38028332591056824,
+    "height": 0.35611799359321594,
+    "true_feature": 1.0,
+    "near": 0.2660576403141022,
+    "near_same_height": 0.2669679522514343
+   },
+   "cos_objects": {
+    "model": 0.3683537542819977,
+    "height": 0.29411840438842773,
+    "true_feature": 1.0,
+    "near": 0.22313463687896729,
+    "near_same_height": 0.23129688203334808
+   },
+   "name_objects": {
+    "model": 0.12760180995475112,
+    "height": 0.0,
+    "true_feature": 0.7285067873303167,
+    "near": 0.18280542986425338,
+    "near_same_height": 0.1755656108597285
+   }
+  },
+  {
+   "room": "fcf66d7b-622d-291c-86b8-7db96aebcee3",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 5145,
+   "object_voxels": 828,
+   "occupied_frac": 0.6157434402332361,
+   "occ_iou": {
+    "model": 0.6635492167407061,
+    "height": 0.6113841113841114,
+    "near": 0.4364299747403873,
+    "near_same_height": 0.3778681382515248
+   },
+   "occ_auc": {
+    "model": 0.8015540457687651,
+    "height": 0.7176504709461842,
+    "near": 0.6455241431768366,
+    "near_same_height": 0.6357847729955091
+   },
+   "cos": {
+    "model": 0.42202118039131165,
+    "height": 0.2984777092933655,
+    "true_feature": 1.0,
+    "near": 0.32501140236854553,
+    "near_same_height": 0.34520643949508667
+   },
+   "cos_objects": {
+    "model": 0.39893263578414917,
+    "height": 0.23264366388320923,
+    "true_feature": 1.0,
+    "near": 0.34381723403930664,
+    "near_same_height": 0.3565712869167328
+   },
+   "name_objects": {
+    "model": 0.2777777777777778,
+    "height": 0.0,
+    "true_feature": 0.7644927536231884,
+    "near": 0.28381642512077293,
+    "near_same_height": 0.3079710144927536
+   }
+  },
+  {
+   "room": "75c25975-9ca2-2844-9769-84677f46d4cf",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 11,
+   "new_voxels": 9817,
+   "object_voxels": 2204,
+   "occupied_frac": 0.4591015585209331,
+   "occ_iou": {
+    "model": 0.605019370052215,
+    "height": 0.45441579813494243,
+    "near": 0.33026772940936033,
+    "near_same_height": 0.3313732928679818
+   },
+   "occ_auc": {
+    "model": 0.8471182095062837,
+    "height": 0.6593043380520863,
+    "near": 0.6429301647113488,
+    "near_same_height": 0.6217757311601915
+   },
+   "cos": {
+    "model": 0.37910833954811096,
+    "height": 0.3679969906806946,
+    "true_feature": 1.0,
+    "near": 0.21421094238758087,
+    "near_same_height": 0.25995707511901855
+   },
+   "cos_objects": {
+    "model": 0.3990269601345062,
+    "height": 0.3723992705345154,
+    "true_feature": 1.0,
+    "near": 0.27651447057724,
+    "near_same_height": 0.3033887445926666
+   },
+   "name_objects": {
+    "model": 0.25862068965517243,
+    "height": 0.0,
+    "true_feature": 0.6361161524500908,
+    "near": 0.15970961887477314,
+    "near_same_height": 0.1882940108892922
+   }
+  },
+  {
+   "room": "5341b79f-8a66-2cdd-84d5-6dba6525dd75",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 14,
+   "new_voxels": 5118,
+   "object_voxels": 585,
+   "occupied_frac": 0.5859710824540836,
+   "occ_iou": {
+    "model": 0.5942881142377152,
+    "height": 0.5573065902578797,
+    "near": 0.4309252217997465,
+    "near_same_height": 0.4580075662042875
+   },
+   "occ_auc": {
+    "model": 0.6567829515611701,
+    "height": 0.5889936412656664,
+    "near": 0.5602093099776377,
+    "near_same_height": 0.5748298827310849
+   },
+   "cos": {
+    "model": 0.3577216863632202,
+    "height": 0.2789528965950012,
+    "true_feature": 1.0,
+    "near": 0.2698580324649811,
+    "near_same_height": 0.2841702699661255
+   },
+   "cos_objects": {
+    "model": 0.3458491861820221,
+    "height": 0.25401100516319275,
+    "true_feature": 1.0,
+    "near": 0.2045869678258896,
+    "near_same_height": 0.2111692577600479
+   },
+   "name_objects": {
+    "model": 0.11623931623931624,
+    "height": 0.0,
+    "true_feature": 0.67008547008547,
+    "near": 0.1094017094017094,
+    "near_same_height": 0.09401709401709402
+   }
+  },
+  {
+   "room": "321c8680-a5a8-2a84-85c2-816a26d59516",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 7526,
+   "object_voxels": 1119,
+   "occupied_frac": 0.5427850119585437,
+   "occ_iou": {
+    "model": 0.5948795180722891,
+    "height": 0.5414138563567095,
+    "near": 0.4111776447105788,
+    "near_same_height": 0.4568634969325153
+   },
+   "occ_auc": {
+    "model": 0.7741028073519092,
+    "height": 0.6412714843006627,
+    "near": 0.6177333807135995,
+    "near_same_height": 0.6273351054691128
+   },
+   "cos": {
+    "model": 0.4151912033557892,
+    "height": 0.2984718680381775,
+    "true_feature": 1.0,
+    "near": 0.3430010676383972,
+    "near_same_height": 0.34858325123786926
+   },
+   "cos_objects": {
+    "model": 0.4519466757774353,
+    "height": 0.27314257621765137,
+    "true_feature": 1.0,
+    "near": 0.4142872393131256,
+    "near_same_height": 0.42088496685028076
+   },
+   "name_objects": {
+    "model": 0.289544235924933,
+    "height": 0.0,
+    "true_feature": 0.5710455764075067,
+    "near": 0.30116175156389635,
+    "near_same_height": 0.28507596067917784
+   }
+  },
+  {
+   "room": "c92fb5b5-f771-2064-8570-dbe16cb33764",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 3916,
+   "object_voxels": 366,
+   "occupied_frac": 0.65755873340143,
+   "occ_iou": {
+    "model": 0.7083213360207313,
+    "height": 0.6309741446852964,
+    "near": 0.3729881035689293,
+    "near_same_height": 0.4225352112676056
+   },
+   "occ_auc": {
+    "model": 0.783986446862579,
+    "height": 0.5908532250240728,
+    "near": 0.6014720213143357,
+    "near_same_height": 0.5929077706102531
+   },
+   "cos": {
+    "model": 0.4640065133571625,
+    "height": 0.22350391745567322,
+    "true_feature": 1.0,
+    "near": 0.4348124563694,
+    "near_same_height": 0.4402298331260681
+   },
+   "cos_objects": {
+    "model": 0.4261316955089569,
+    "height": 0.25599154829978943,
+    "true_feature": 1.0,
+    "near": 0.3462742567062378,
+    "near_same_height": 0.35010775923728943
+   },
+   "name_objects": {
+    "model": 0.32786885245901637,
+    "height": 0.0,
+    "true_feature": 0.6038251366120219,
+    "near": 0.28415300546448086,
+    "near_same_height": 0.23497267759562843
+   }
+  },
+  {
+   "room": "10b17940-3938-2467-8a7a-958300ba83d3",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 10,
+   "new_voxels": 14504,
+   "object_voxels": 1530,
+   "occupied_frac": 0.42464147821290676,
+   "occ_iou": {
+    "model": 0.5840060273382843,
+    "height": 0.42679537808980544,
+    "near": 0.27127347417840375,
+    "near_same_height": 0.33285795778665145
+   },
+   "occ_auc": {
+    "model": 0.8602920645630944,
+    "height": 0.7125907995732425,
+    "near": 0.6107406474579038,
+    "near_same_height": 0.6383703633228142
+   },
+   "cos": {
+    "model": 0.42260777950286865,
+    "height": 0.4125683307647705,
+    "true_feature": 1.0,
+    "near": 0.18235723674297333,
+    "near_same_height": 0.2555789053440094
+   },
+   "cos_objects": {
+    "model": 0.38042765855789185,
+    "height": 0.3575350046157837,
+    "true_feature": 1.0,
+    "near": 0.13033173978328705,
+    "near_same_height": 0.19649766385555267
+   },
+   "name_objects": {
+    "model": 0.13202614379084968,
+    "height": 0.11764705882352941,
+    "true_feature": 0.545751633986928,
+    "near": 0.10261437908496732,
+    "near_same_height": 0.11830065359477124
+   }
+  },
+  {
+   "room": "c7895f27-339c-2d13-836b-c12dca280261",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 19176,
+   "object_voxels": 3728,
+   "occupied_frac": 0.41040884438881936,
+   "occ_iou": {
+    "model": 0.5151080223598731,
+    "height": 0.42886041807147673,
+    "near": 0.3931199045535892,
+    "near_same_height": 0.3750136032212428
+   },
+   "occ_auc": {
+    "model": 0.8150816233455782,
+    "height": 0.7321453160110418,
+    "near": 0.6544443348046297,
+    "near_same_height": 0.6606007964645731
+   },
+   "cos": {
+    "model": 0.40529948472976685,
+    "height": 0.38570407032966614,
+    "true_feature": 1.0,
+    "near": 0.3263757824897766,
+    "near_same_height": 0.36943110823631287
+   },
+   "cos_objects": {
+    "model": 0.3842143416404724,
+    "height": 0.3478119671344757,
+    "true_feature": 1.0,
+    "near": 0.3500097393989563,
+    "near_same_height": 0.3800215721130371
+   },
+   "name_objects": {
+    "model": 0.2438304721030043,
+    "height": 0.10005364806866952,
+    "true_feature": 0.4927575107296137,
+    "near": 0.22934549356223177,
+    "near_same_height": 0.22371244635193133
+   }
+  },
+  {
+   "room": "38770ca1-86d7-27b8-8619-ab66f67d9adf",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 8252,
+   "object_voxels": 808,
+   "occupied_frac": 0.49103247697527874,
+   "occ_iou": {
+    "model": 0.5768313999682186,
+    "height": 0.49143593045717965,
+    "near": 0.3436936936936937,
+    "near_same_height": 0.3584986137769247
+   },
+   "occ_auc": {
+    "model": 0.801211159685987,
+    "height": 0.6699501421990316,
+    "near": 0.6421115968598693,
+    "near_same_height": 0.6315950970714052
+   },
+   "cos": {
+    "model": 0.3798180818557739,
+    "height": 0.30892717838287354,
+    "true_feature": 1.0,
+    "near": 0.29269254207611084,
+    "near_same_height": 0.3242250978946686
+   },
+   "cos_objects": {
+    "model": 0.348449170589447,
+    "height": 0.17991121113300323,
+    "true_feature": 1.0,
+    "near": 0.23083403706550598,
+    "near_same_height": 0.2777705192565918
+   },
+   "name_objects": {
+    "model": 0.27970297029702973,
+    "height": 0.0,
+    "true_feature": 0.7772277227722773,
+    "near": 0.2141089108910891,
+    "near_same_height": 0.18811881188118812
+   }
+  },
+  {
+   "room": "137a8158-1db5-2cc0-8003-31c12610471e",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 6858,
+   "object_voxels": 932,
+   "occupied_frac": 0.41601049868766404,
+   "occ_iou": {
+    "model": 0.559106830122592,
+    "height": 0.4117094552285535,
+    "near": 0.5172226742609167,
+    "near_same_height": 0.4578420467185762
+   },
+   "occ_auc": {
+    "model": 0.859978304371551,
+    "height": 0.671027934324996,
+    "near": 0.7300897537384264,
+    "near_same_height": 0.6556792180121851
+   },
+   "cos": {
+    "model": 0.34665387868881226,
+    "height": 0.3680086135864258,
+    "true_feature": 1.0,
+    "near": 0.2972239553928375,
+    "near_same_height": 0.2942033112049103
+   },
+   "cos_objects": {
+    "model": 0.3217497169971466,
+    "height": 0.3100270926952362,
+    "true_feature": 1.0,
+    "near": 0.2861456573009491,
+    "near_same_height": 0.27117201685905457
+   },
+   "name_objects": {
+    "model": 0.1405579399141631,
+    "height": 0.0,
+    "true_feature": 0.48068669527896996,
+    "near": 0.15987124463519314,
+    "near_same_height": 0.1351931330472103
+   }
+  },
+  {
+   "room": "d7d40d4e-7a5d-2b36-97e7-34324c52ac42",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 9,
+   "new_voxels": 11023,
+   "object_voxels": 49,
+   "occupied_frac": 0.3946294112310623,
+   "occ_iou": {
+    "model": 0.4579561696045736,
+    "height": 0.4106508875739645,
+    "near": 0.36039862767521647,
+    "near_same_height": 0.33513722458446077
+   },
+   "occ_auc": {
+    "model": 0.7842562496662653,
+    "height": 0.7364591569043891,
+    "near": 0.6208642823800148,
+    "near_same_height": 0.6375689991060216
+   },
+   "cos": {
+    "model": 0.33292290568351746,
+    "height": 0.3844181299209595,
+    "true_feature": 1.0,
+    "near": 0.37709611654281616,
+    "near_same_height": 0.3999459743499756
+   },
+   "cos_objects": {
+    "model": 0.26562759280204773,
+    "height": 0.18471647799015045,
+    "true_feature": 1.0,
+    "near": 0.32579413056373596,
+    "near_same_height": 0.44130373001098633
+   },
+   "name_objects": {
+    "model": 0.02040816326530612,
+    "height": 0.0,
+    "true_feature": 0.9591836734693877,
+    "near": 0.32653061224489793,
+    "near_same_height": 0.30612244897959184
+   }
+  },
+  {
+   "room": "1d234022-e280-2b1a-8cec-e9787bb0d7b2",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 10,
+   "new_voxels": 5731,
+   "object_voxels": 277,
+   "occupied_frac": 0.574245332402722,
+   "occ_iou": {
+    "model": 0.6005154639175257,
+    "height": 0.5677536231884058,
+    "near": 0.436633912824389,
+    "near_same_height": 0.5004520795660036
+   },
+   "occ_auc": {
+    "model": 0.6896337378145065,
+    "height": 0.6449042595055566,
+    "near": 0.6243594054326006,
+    "near_same_height": 0.6041997922799887
+   },
+   "cos": {
+    "model": 0.3889569044113159,
+    "height": 0.3286665380001068,
+    "true_feature": 1.0,
+    "near": 0.3123507797718048,
+    "near_same_height": 0.3273661732673645
+   },
+   "cos_objects": {
+    "model": 0.3416544795036316,
+    "height": 0.2093529999256134,
+    "true_feature": 1.0,
+    "near": 0.2570531666278839,
+    "near_same_height": 0.26095184683799744
+   },
+   "name_objects": {
+    "model": 0.11913357400722022,
+    "height": 0.0,
+    "true_feature": 0.6570397111913358,
+    "near": 0.20216606498194944,
+    "near_same_height": 0.21660649819494585
+   }
+  },
+  {
+   "room": "b05fdd8a-fca0-2d4f-8ac5-f6ae697787f5",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 11680,
+   "object_voxels": 2329,
+   "occupied_frac": 0.42962328767123287,
+   "occ_iou": {
+    "model": 0.5646741793238609,
+    "height": 0.4322539216585634,
+    "near": 0.445179148085499,
+    "near_same_height": 0.40452930728241565
+   },
+   "occ_auc": {
+    "model": 0.8566635345419356,
+    "height": 0.5976959828436302,
+    "near": 0.67700852134956,
+    "near_same_height": 0.6418783403464131
+   },
+   "cos": {
+    "model": 0.40823620557785034,
+    "height": 0.39530253410339355,
+    "true_feature": 1.0,
+    "near": 0.2746644616127014,
+    "near_same_height": 0.27749115228652954
+   },
+   "cos_objects": {
+    "model": 0.3960972726345062,
+    "height": 0.3406088352203369,
+    "true_feature": 1.0,
+    "near": 0.2579704225063324,
+    "near_same_height": 0.2569718360900879
+   },
+   "name_objects": {
+    "model": 0.253327608415629,
+    "height": 0.0047230571060541005,
+    "true_feature": 0.5508802060970374,
+    "near": 0.23014169171318163,
+    "near_same_height": 0.21768999570631173
+   }
+  },
+  {
+   "room": "5341b7e3-8a66-2cdd-8709-66a2159f0017",
+   "frames_seen": 5,
+   "scored_at_cm": 20,
+   "cases": 18,
+   "new_voxels": 8800,
+   "object_voxels": 1680,
+   "occupied_frac": 0.51,
+   "occ_iou": {
+    "model": 0.627847721822542,
+    "height": 0.5050859772341971,
+    "near": 0.42731979291119077,
+    "near_same_height": 0.4021890547263682
+   },
+   "occ_auc": {
+    "model": 0.8454103490569782,
+    "height": 0.6427126377410468,
+    "near": 0.6771617738004292,
+    "near_same_height": 0.6628878824256975
+   },
+   "cos": {
+    "model": 0.4032297730445862,
+    "height": 0.37835144996643066,
+    "true_feature": 1.0,
+    "near": 0.24250853061676025,
+    "near_same_height": 0.26144805550575256
+   },
+   "cos_objects": {
+    "model": 0.3680897355079651,
+    "height": 0.3290119767189026,
+    "true_feature": 1.0,
+    "near": 0.2116761952638626,
+    "near_same_height": 0.22546499967575073
+   },
+   "name_objects": {
+    "model": 0.24166666666666667,
+    "height": 0.02023809523809524,
+    "true_feature": 0.6797619047619048,
+    "near": 0.2702380952380952,
+    "near_same_height": 0.28154761904761905
+   }
+  },
+  {
+   "room": "0cac7584-8d6f-2d13-8df8-c05e4307b418",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 16,
+   "new_voxels": 10685,
+   "object_voxels": 1414,
+   "occupied_frac": 0.4046794571829668,
+   "occ_iou": {
+    "model": 0.5862973760932945,
+    "height": 0.40829220138203354,
+    "near": 0.5239877509356924,
+    "near_same_height": 0.4585410895660203
+   },
+   "occ_auc": {
+    "model": 0.885554785674324,
+    "height": 0.641427743733822,
+    "near": 0.7340011061276067,
+    "near_same_height": 0.7013614524272782
+   },
+   "cos": {
+    "model": 0.448003888130188,
+    "height": 0.4118497669696808,
+    "true_feature": 1.0,
+    "near": 0.30819737911224365,
+    "near_same_height": 0.3080364465713501
+   },
+   "cos_objects": {
+    "model": 0.40700870752334595,
+    "height": 0.29614830017089844,
+    "true_feature": 1.0,
+    "near": 0.2729364037513733,
+    "near_same_height": 0.262105792760849
+   },
+   "name_objects": {
+    "model": 0.19094766619519093,
+    "height": 0.0,
+    "true_feature": 0.7722772277227723,
+    "near": 0.28005657708628007,
+    "near_same_height": 0.24752475247524752
+   }
+  },
+  {
+   "room": "ab835fae-54c6-29a1-995e-b06cfc555786",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 4243,
+   "object_voxels": 254,
+   "occupied_frac": 0.5821352816403488,
+   "occ_iou": {
+    "model": 0.6028014007003502,
+    "height": 0.5736816165598817,
+    "near": 0.4196366177498253,
+    "near_same_height": 0.432145305003427
+   },
+   "occ_auc": {
+    "model": 0.7727570096659062,
+    "height": 0.6044097129456467,
+    "near": 0.6325703135882137,
+    "near_same_height": 0.6289236203876867
+   },
+   "cos": {
+    "model": 0.4347366690635681,
+    "height": 0.3020654320716858,
+    "true_feature": 1.0,
+    "near": 0.4214121103286743,
+    "near_same_height": 0.4375026226043701
+   },
+   "cos_objects": {
+    "model": 0.393297404050827,
+    "height": 0.20776686072349548,
+    "true_feature": 1.0,
+    "near": 0.3561653196811676,
+    "near_same_height": 0.370825856924057
+   },
+   "name_objects": {
+    "model": 0.6141732283464567,
+    "height": 0.0,
+    "true_feature": 0.8464566929133859,
+    "near": 0.32677165354330706,
+    "near_same_height": 0.3661417322834646
+   }
+  },
+  {
+   "room": "4238490c-60a7-271e-9f38-3c651e3b3912",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 3667,
+   "object_voxels": 557,
+   "occupied_frac": 0.6599400054540496,
+   "occ_iou": {
+    "model": 0.6951888924765902,
+    "height": 0.640373197625106,
+    "near": 0.42995890922674634,
+    "near_same_height": 0.4455302207745204
+   },
+   "occ_auc": {
+    "model": 0.7964572826022123,
+    "height": 0.6293595538383029,
+    "near": 0.6347626038028459,
+    "near_same_height": 0.6168087708019909
+   },
+   "cos": {
+    "model": 0.3824019134044647,
+    "height": 0.2542351484298706,
+    "true_feature": 1.0,
+    "near": 0.346510112285614,
+    "near_same_height": 0.31227463483810425
+   },
+   "cos_objects": {
+    "model": 0.3603837192058563,
+    "height": 0.2256537526845932,
+    "true_feature": 1.0,
+    "near": 0.32371464371681213,
+    "near_same_height": 0.2777821123600006
+   },
+   "name_objects": {
+    "model": 0.33213644524236985,
+    "height": 0.0,
+    "true_feature": 0.533213644524237,
+    "near": 0.37163375224416517,
+    "near_same_height": 0.2998204667863555
+   }
+  },
+  {
+   "room": "6bde60cb-9162-246f-8cf5-d04f7426e56f",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 9,
+   "new_voxels": 5242,
+   "object_voxels": 689,
+   "occupied_frac": 0.3706600534147272,
+   "occ_iou": {
+    "model": 0.6743679163034002,
+    "height": 0.3844403062280157,
+    "near": 0.5276347408170271,
+    "near_same_height": 0.5332550860719875
+   },
+   "occ_auc": {
+    "model": 0.9353921562968364,
+    "height": 0.7572119438554736,
+    "near": 0.7485081413182646,
+    "near_same_height": 0.7578393271592929
+   },
+   "cos": {
+    "model": 0.47812673449516296,
+    "height": 0.3466430604457855,
+    "true_feature": 1.0,
+    "near": 0.38179999589920044,
+    "near_same_height": 0.4064570963382721
+   },
+   "cos_objects": {
+    "model": 0.513762891292572,
+    "height": 0.3351577818393707,
+    "true_feature": 1.0,
+    "near": 0.4316973090171814,
+    "near_same_height": 0.46938538551330566
+   },
+   "name_objects": {
+    "model": 0.3062409288824383,
+    "height": 0.10014513788098693,
+    "true_feature": 0.49927431059506533,
+    "near": 0.39622641509433965,
+    "near_same_height": 0.3904208998548621
+   }
+  },
+  {
+   "room": "b1f23308-d255-2761-94da-981d962c6bf8",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 9,
+   "new_voxels": 5691,
+   "object_voxels": 197,
+   "occupied_frac": 0.29573010015814444,
+   "occ_iou": {
+    "model": 0.44493134677183754,
+    "height": 0.304661487236404,
+    "near": 0.4133050247699929,
+    "near_same_height": 0.5268987341772152
+   },
+   "occ_auc": {
+    "model": 0.8915014593510543,
+    "height": 0.8145389257136351,
+    "near": 0.7044095854636537,
+    "near_same_height": 0.7702195875628423
+   },
+   "cos": {
+    "model": 0.39264366030693054,
+    "height": 0.33356794714927673,
+    "true_feature": 1.0,
+    "near": 0.3554854393005371,
+    "near_same_height": 0.3910926878452301
+   },
+   "cos_objects": {
+    "model": 0.4750336706638336,
+    "height": 0.41175687313079834,
+    "true_feature": 1.0,
+    "near": 0.2708451449871063,
+    "near_same_height": 0.41842496395111084
+   },
+   "name_objects": {
+    "model": 0.7411167512690355,
+    "height": 0.34517766497461927,
+    "true_feature": 0.9390862944162437,
+    "near": 0.25888324873096447,
+    "near_same_height": 0.48223350253807107
+   }
+  },
+  {
+   "room": "4d3d82b0-8cf4-2e04-80a8-c955ea964c2f",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 5294,
+   "object_voxels": 713,
+   "occupied_frac": 0.6112580279561768,
+   "occ_iou": {
+    "model": 0.6527072758037225,
+    "height": 0.5959159630865895,
+    "near": 0.41534391534391535,
+    "near_same_height": 0.4505723204994797
+   },
+   "occ_auc": {
+    "model": 0.7590923929169054,
+    "height": 0.6283991832650418,
+    "near": 0.610416283765846,
+    "near_same_height": 0.6198981093408581
+   },
+   "cos": {
+    "model": 0.44701898097991943,
+    "height": 0.3022100031375885,
+    "true_feature": 1.0,
+    "near": 0.4116189181804657,
+    "near_same_height": 0.4108545780181885
+   },
+   "cos_objects": {
+    "model": 0.45728325843811035,
+    "height": 0.16787150502204895,
+    "true_feature": 1.0,
+    "near": 0.457353800535202,
+    "near_same_height": 0.44207823276519775
+   },
+   "name_objects": {
+    "model": 0.42075736325385693,
+    "height": 0.0,
+    "true_feature": 0.8835904628330996,
+    "near": 0.4600280504908836,
+    "near_same_height": 0.4375876577840112
+   }
+  },
+  {
+   "room": "e61b0e04-bada-2f31-82d6-72831a602ba7",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 15771,
+   "object_voxels": 2080,
+   "occupied_frac": 0.4216600088770528,
+   "occ_iou": {
+    "model": 0.5704587155963303,
+    "height": 0.4304878048780488,
+    "near": 0.39914570479354533,
+    "near_same_height": 0.44995950480157354
+   },
+   "occ_auc": {
+    "model": 0.8784900910317676,
+    "height": 0.7164842761437087,
+    "near": 0.6554649478646731,
+    "near_same_height": 0.6831526436967322
+   },
+   "cos": {
+    "model": 0.42287832498550415,
+    "height": 0.36914491653442383,
+    "true_feature": 1.0,
+    "near": 0.3213455379009247,
+    "near_same_height": 0.321820467710495
+   },
+   "cos_objects": {
+    "model": 0.40775159001350403,
+    "height": 0.3034016489982605,
+    "true_feature": 1.0,
+    "near": 0.38208019733428955,
+    "near_same_height": 0.3601286709308624
+   },
+   "name_objects": {
+    "model": 0.3451923076923077,
+    "height": 0.0889423076923077,
+    "true_feature": 0.7403846153846154,
+    "near": 0.34375,
+    "near_same_height": 0.33028846153846153
+   }
+  },
+  {
+   "room": "c7895f7c-339c-2d13-819f-3bb0b26c91f6",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 14,
+   "new_voxels": 5798,
+   "object_voxels": 814,
+   "occupied_frac": 0.48258020006898933,
+   "occ_iou": {
+    "model": 0.5499476439790576,
+    "height": 0.46834763948497854,
+    "near": 0.3648686811635131,
+    "near_same_height": 0.34301130524152107
+   },
+   "occ_auc": {
+    "model": 0.780351798903979,
+    "height": 0.5373299380509888,
+    "near": 0.6070458660948296,
+    "near_same_height": 0.5562299261377174
+   },
+   "cos": {
+    "model": 0.38647007942199707,
+    "height": 0.3680627644062042,
+    "true_feature": 1.0,
+    "near": 0.27048036456108093,
+    "near_same_height": 0.29489395022392273
+   },
+   "cos_objects": {
+    "model": 0.3660804033279419,
+    "height": 0.31322726607322693,
+    "true_feature": 1.0,
+    "near": 0.258627325296402,
+    "near_same_height": 0.2657693326473236
+   },
+   "name_objects": {
+    "model": 0.20270270270270271,
+    "height": 0.0,
+    "true_feature": 0.5454545454545454,
+    "near": 0.12039312039312039,
+    "near_same_height": 0.12653562653562653
+   }
+  },
+  {
+   "room": "0cac75dc-8d6f-2d13-8d08-9c497bd6acdc",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 9,
+   "new_voxels": 7142,
+   "object_voxels": 1598,
+   "occupied_frac": 0.47549705964715766,
+   "occ_iou": {
+    "model": 0.58327246165084,
+    "height": 0.46829843703922147,
+    "near": 0.4375947448206165,
+    "near_same_height": 0.37566539923954373
+   },
+   "occ_auc": {
+    "model": 0.8552636750500102,
+    "height": 0.6244586687519691,
+    "near": 0.6799925417107656,
+    "near_same_height": 0.6449197164843913
+   },
+   "cos": {
+    "model": 0.39404892921447754,
+    "height": 0.36961665749549866,
+    "true_feature": 1.0,
+    "near": 0.22644424438476562,
+    "near_same_height": 0.2326110601425171
+   },
+   "cos_objects": {
+    "model": 0.3723524808883667,
+    "height": 0.31712618470191956,
+    "true_feature": 1.0,
+    "near": 0.2631877660751343,
+    "near_same_height": 0.24708382785320282
+   },
+   "name_objects": {
+    "model": 0.2327909887359199,
+    "height": 0.008760951188986232,
+    "true_feature": 0.6057571964956195,
+    "near": 0.23654568210262827,
+    "near_same_height": 0.17959949937421776
+   }
+  },
+  {
+   "room": "6bde6081-9162-246f-8c4e-ffaf709d17b1",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 8,
+   "new_voxels": 7875,
+   "object_voxels": 778,
+   "occupied_frac": 0.35149206349206347,
+   "occ_iou": {
+    "model": 0.5210335255178304,
+    "height": 0.36496850178033413,
+    "near": 0.4127128263337117,
+    "near_same_height": 0.45545134818288396
+   },
+   "occ_auc": {
+    "model": 0.8767112124240672,
+    "height": 0.6969809940113931,
+    "near": 0.6681257364084884,
+    "near_same_height": 0.7176573777802427
+   },
+   "cos": {
+    "model": 0.44835618138313293,
+    "height": 0.3634793162345886,
+    "true_feature": 1.0,
+    "near": 0.37296047806739807,
+    "near_same_height": 0.3626610338687897
+   },
+   "cos_objects": {
+    "model": 0.46596795320510864,
+    "height": 0.32330334186553955,
+    "true_feature": 1.0,
+    "near": 0.40723684430122375,
+    "near_same_height": 0.44213348627090454
+   },
+   "name_objects": {
+    "model": 0.2892030848329049,
+    "height": 0.06555269922879177,
+    "true_feature": 0.4498714652956298,
+    "near": 0.2275064267352185,
+    "near_same_height": 0.2892030848329049
+   }
+  },
+  {
+   "room": "280d8ebb-6cc6-2788-9153-98959a2da801",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 9862,
+   "object_voxels": 1088,
+   "occupied_frac": 0.43277225714865136,
+   "occ_iou": {
+    "model": 0.6190173318492607,
+    "height": 0.44200151630022744,
+    "near": 0.4991813716572676,
+    "near_same_height": 0.4132762312633833
+   },
+   "occ_auc": {
+    "model": 0.8826925245250383,
+    "height": 0.7258335974847867,
+    "near": 0.7116122039981918,
+    "near_same_height": 0.6710388339494819
+   },
+   "cos": {
+    "model": 0.36402812600135803,
+    "height": 0.34370046854019165,
+    "true_feature": 1.0,
+    "near": 0.33439916372299194,
+    "near_same_height": 0.3265344202518463
+   },
+   "cos_objects": {
+    "model": 0.3705662488937378,
+    "height": 0.28485241532325745,
+    "true_feature": 1.0,
+    "near": 0.29721033573150635,
+    "near_same_height": 0.3269329071044922
+   },
+   "name_objects": {
+    "model": 0.140625,
+    "height": 0.03125,
+    "true_feature": 0.5367647058823529,
+    "near": 0.11213235294117647,
+    "near_same_height": 0.12591911764705882
+   }
+  },
+  {
+   "room": "1d233fe8-e280-2b1a-8fac-c3646a1cd64a",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 16,
+   "new_voxels": 5697,
+   "object_voxels": 357,
+   "occupied_frac": 0.5469545374758645,
+   "occ_iou": {
+    "model": 0.5855855855855856,
+    "height": 0.5369656943680059,
+    "near": 0.41214139344262296,
+    "near_same_height": 0.39426800929512007
+   },
+   "occ_auc": {
+    "model": 0.7593974482231415,
+    "height": 0.6650559111986031,
+    "near": 0.6055295586041771,
+    "near_same_height": 0.5983770881215001
+   },
+   "cos": {
+    "model": 0.4351711869239807,
+    "height": 0.3331029713153839,
+    "true_feature": 1.0,
+    "near": 0.36696138978004456,
+    "near_same_height": 0.38244155049324036
+   },
+   "cos_objects": {
+    "model": 0.386627197265625,
+    "height": 0.2568662464618683,
+    "true_feature": 1.0,
+    "near": 0.3438381254673004,
+    "near_same_height": 0.32479187846183777
+   },
+   "name_objects": {
+    "model": 0.19607843137254902,
+    "height": 0.0,
+    "true_feature": 0.3389355742296919,
+    "near": 0.1400560224089636,
+    "near_same_height": 0.12605042016806722
+   }
+  },
+  {
+   "room": "4138582f-a238-2435-8332-6902542c2823",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 7713,
+   "object_voxels": 665,
+   "occupied_frac": 0.3997147672760275,
+   "occ_iou": {
+    "model": 0.5114418604651163,
+    "height": 0.3936865526352385,
+    "near": 0.3559928443649374,
+    "near_same_height": 0.40698619008935827
+   },
+   "occ_auc": {
+    "model": 0.8275770283495711,
+    "height": 0.6532737530202903,
+    "near": 0.6362834859036771,
+    "near_same_height": 0.677881351716968
+   },
+   "cos": {
+    "model": 0.39218050241470337,
+    "height": 0.36205628514289856,
+    "true_feature": 1.0,
+    "near": 0.31875985860824585,
+    "near_same_height": 0.3271833658218384
+   },
+   "cos_objects": {
+    "model": 0.3799693286418915,
+    "height": 0.33924171328544617,
+    "true_feature": 1.0,
+    "near": 0.3163633942604065,
+    "near_same_height": 0.3286968171596527
+   },
+   "name_objects": {
+    "model": 0.1699248120300752,
+    "height": 0.0887218045112782,
+    "true_feature": 0.1443609022556391,
+    "near": 0.07969924812030076,
+    "near_same_height": 0.0887218045112782
+   }
+  },
+  {
+   "room": "43b8cae1-6678-2e38-9865-c19c07c25015",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 9733,
+   "object_voxels": 1460,
+   "occupied_frac": 0.47498201993218947,
+   "occ_iou": {
+    "model": 0.6085586332725161,
+    "height": 0.47354269735426974,
+    "near": 0.4672929714683368,
+    "near_same_height": 0.44742489270386265
+   },
+   "occ_auc": {
+    "model": 0.8462000810209143,
+    "height": 0.6675660242139934,
+    "near": 0.680425723843981,
+    "near_same_height": 0.6757894141984708
+   },
+   "cos": {
+    "model": 0.3906225562095642,
+    "height": 0.3696834444999695,
+    "true_feature": 1.0,
+    "near": 0.3192780017852783,
+    "near_same_height": 0.32710060477256775
+   },
+   "cos_objects": {
+    "model": 0.32998111844062805,
+    "height": 0.2762215733528137,
+    "true_feature": 1.0,
+    "near": 0.3058931529521942,
+    "near_same_height": 0.30392080545425415
+   },
+   "name_objects": {
+    "model": 0.1952054794520548,
+    "height": 0.06506849315068493,
+    "true_feature": 0.5417808219178082,
+    "near": 0.20753424657534247,
+    "near_same_height": 0.19246575342465752
+   }
+  },
+  {
+   "room": "4a9a43d2-7736-2874-874d-d0fad0570e19",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 3209,
+   "object_voxels": 611,
+   "occupied_frac": 0.5440947335618572,
+   "occ_iou": {
+    "model": 0.645135880267822,
+    "height": 0.5300193673337638,
+    "near": 0.5641399416909622,
+    "near_same_height": 0.5353260869565217
+   },
+   "occ_auc": {
+    "model": 0.8044337648244322,
+    "height": 0.49752172527538774,
+    "near": 0.7258440149107539,
+    "near_same_height": 0.6805932356664858
+   },
+   "cos": {
+    "model": 0.41420453786849976,
+    "height": 0.29893383383750916,
+    "true_feature": 1.0,
+    "near": 0.4135984778404236,
+    "near_same_height": 0.4148595929145813
+   },
+   "cos_objects": {
+    "model": 0.37700942158699036,
+    "height": 0.191767618060112,
+    "true_feature": 1.0,
+    "near": 0.4143159091472626,
+    "near_same_height": 0.41091349720954895
+   },
+   "name_objects": {
+    "model": 0.3829787234042553,
+    "height": 0.0,
+    "true_feature": 0.5188216039279869,
+    "near": 0.23404255319148937,
+    "near_same_height": 0.309328968903437
+   }
+  },
+  {
+   "room": "ddc73797-765b-241a-9e2c-097c5989baf6",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 11196,
+   "object_voxels": 2043,
+   "occupied_frac": 0.41211146838156487,
+   "occ_iou": {
+    "model": 0.52668484612388,
+    "height": 0.41761658031088084,
+    "near": 0.44336195508586523,
+    "near_same_height": 0.37923911172318814
+   },
+   "occ_auc": {
+    "model": 0.8253454272380164,
+    "height": 0.6341497683783004,
+    "near": 0.6814211157908296,
+    "near_same_height": 0.6479520732549148
+   },
+   "cos": {
+    "model": 0.4304679334163666,
+    "height": 0.3759647607803345,
+    "true_feature": 1.0,
+    "near": 0.29989728331565857,
+    "near_same_height": 0.3097485899925232
+   },
+   "cos_objects": {
+    "model": 0.4368807375431061,
+    "height": 0.34070631861686707,
+    "true_feature": 1.0,
+    "near": 0.31695500016212463,
+    "near_same_height": 0.3251405656337738
+   },
+   "name_objects": {
+    "model": 0.31962799804209496,
+    "height": 0.10768477728830152,
+    "true_feature": 0.6421928536465982,
+    "near": 0.22320117474302498,
+    "near_same_height": 0.20851688693098386
+   }
+  },
+  {
+   "room": "742e8f15-be0a-294e-9ebb-6c72dbcb9662",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 6068,
+   "object_voxels": 819,
+   "occupied_frac": 0.4911008569545155,
+   "occ_iou": {
+    "model": 0.6364928909952606,
+    "height": 0.4930058000682361,
+    "near": 0.47010144153764016,
+    "near_same_height": 0.43350604490500866
+   },
+   "occ_auc": {
+    "model": 0.8735254677122092,
+    "height": 0.6774780922905728,
+    "near": 0.6714413012483917,
+    "near_same_height": 0.6726975171262649
+   },
+   "cos": {
+    "model": 0.4111766815185547,
+    "height": 0.33216720819473267,
+    "true_feature": 1.0,
+    "near": 0.31403815746307373,
+    "near_same_height": 0.31825363636016846
+   },
+   "cos_objects": {
+    "model": 0.43073564767837524,
+    "height": 0.2956649959087372,
+    "true_feature": 1.0,
+    "near": 0.30658209323883057,
+    "near_same_height": 0.3014417886734009
+   },
+   "name_objects": {
+    "model": 0.30036630036630035,
+    "height": 0.0,
+    "true_feature": 0.746031746031746,
+    "near": 0.38705738705738707,
+    "near_same_height": 0.2771672771672772
+   }
+  },
+  {
+   "room": "fcf66d7b-622d-291c-86b8-7db96aebcee3",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 10,
+   "new_voxels": 3281,
+   "object_voxels": 403,
+   "occupied_frac": 0.6187138067662298,
+   "occ_iou": {
+    "model": 0.6949215832710979,
+    "height": 0.598342365317182,
+    "near": 0.42473851750795816,
+    "near_same_height": 0.32267168391345247
+   },
+   "occ_auc": {
+    "model": 0.8400266978535399,
+    "height": 0.7045524171795569,
+    "near": 0.6625032978543275,
+    "near_same_height": 0.6305962126850244
+   },
+   "cos": {
+    "model": 0.44304555654525757,
+    "height": 0.3360048532485962,
+    "true_feature": 1.0,
+    "near": 0.3631446659564972,
+    "near_same_height": 0.3375436067581177
+   },
+   "cos_objects": {
+    "model": 0.4148678183555603,
+    "height": 0.2609783411026001,
+    "true_feature": 1.0,
+    "near": 0.3782981336116791,
+    "near_same_height": 0.368977427482605
+   },
+   "name_objects": {
+    "model": 0.26054590570719605,
+    "height": 0.0,
+    "true_feature": 0.7667493796526055,
+    "near": 0.2729528535980149,
+    "near_same_height": 0.24813895781637718
+   }
+  },
+  {
+   "room": "75c25975-9ca2-2844-9769-84677f46d4cf",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 9,
+   "new_voxels": 6443,
+   "object_voxels": 1415,
+   "occupied_frac": 0.4606549743908117,
+   "occ_iou": {
+    "model": 0.6082057208899162,
+    "height": 0.45339336334834085,
+    "near": 0.345074812967581,
+    "near_same_height": 0.29121390872399877
+   },
+   "occ_auc": {
+    "model": 0.8740554402838915,
+    "height": 0.6549487579747522,
+    "near": 0.6519568442281215,
+    "near_same_height": 0.6216159902266866
+   },
+   "cos": {
+    "model": 0.4028490483760834,
+    "height": 0.38959386944770813,
+    "true_feature": 1.0,
+    "near": 0.20509755611419678,
+    "near_same_height": 0.28732311725616455
+   },
+   "cos_objects": {
+    "model": 0.4176628291606903,
+    "height": 0.38450151681900024,
+    "true_feature": 1.0,
+    "near": 0.2615989148616791,
+    "near_same_height": 0.3174423277378082
+   },
+   "name_objects": {
+    "model": 0.34275618374558303,
+    "height": 0.0,
+    "true_feature": 0.6247349823321555,
+    "near": 0.19646643109540637,
+    "near_same_height": 0.1568904593639576
+   }
+  },
+  {
+   "room": "5341b79f-8a66-2cdd-84d5-6dba6525dd75",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 12,
+   "new_voxels": 4034,
+   "object_voxels": 384,
+   "occupied_frac": 0.5736241943480417,
+   "occ_iou": {
+    "model": 0.5942544459644323,
+    "height": 0.5443663804319542,
+    "near": 0.46570868713259306,
+    "near_same_height": 0.43851132686084143
+   },
+   "occ_auc": {
+    "model": 0.7083395308637013,
+    "height": 0.5773476915036884,
+    "near": 0.5906825993447369,
+    "near_same_height": 0.567201664288155
+   },
+   "cos": {
+    "model": 0.36565935611724854,
+    "height": 0.2853504419326782,
+    "true_feature": 1.0,
+    "near": 0.32491883635520935,
+    "near_same_height": 0.32442325353622437
+   },
+   "cos_objects": {
+    "model": 0.3869391977787018,
+    "height": 0.2567761242389679,
+    "true_feature": 1.0,
+    "near": 0.31948280334472656,
+    "near_same_height": 0.27985358238220215
+   },
+   "name_objects": {
+    "model": 0.16927083333333334,
+    "height": 0.0,
+    "true_feature": 0.6302083333333334,
+    "near": 0.19791666666666666,
+    "near_same_height": 0.14322916666666666
+   }
+  },
+  {
+   "room": "321c8680-a5a8-2a84-85c2-816a26d59516",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 5818,
+   "object_voxels": 807,
+   "occupied_frac": 0.5410794087315228,
+   "occ_iou": {
+    "model": 0.6036796536796537,
+    "height": 0.537833424060969,
+    "near": 0.412750825501651,
+    "near_same_height": 0.4193131939065324
+   },
+   "occ_auc": {
+    "model": 0.8059416477497157,
+    "height": 0.6444015937828667,
+    "near": 0.6103475722056451,
+    "near_same_height": 0.622173759928425
+   },
+   "cos": {
+    "model": 0.4361957311630249,
+    "height": 0.2998405694961548,
+    "true_feature": 1.0,
+    "near": 0.37744757533073425,
+    "near_same_height": 0.39030152559280396
+   },
+   "cos_objects": {
+    "model": 0.46574869751930237,
+    "height": 0.2737217843532562,
+    "true_feature": 1.0,
+    "near": 0.41533833742141724,
+    "near_same_height": 0.4190298318862915
+   },
+   "name_objects": {
+    "model": 0.3048327137546468,
+    "height": 0.0,
+    "true_feature": 0.573729863692689,
+    "near": 0.2862453531598513,
+    "near_same_height": 0.2527881040892193
+   }
+  },
+  {
+   "room": "c92fb5b5-f771-2064-8570-dbe16cb33764",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 2989,
+   "object_voxels": 289,
+   "occupied_frac": 0.6617597858815657,
+   "occ_iou": {
+    "model": 0.7212167886022334,
+    "height": 0.6346483704974271,
+    "near": 0.41678192715537116,
+    "near_same_height": 0.44684605205116895
+   },
+   "occ_auc": {
+    "model": 0.7907869352191615,
+    "height": 0.5876126011247361,
+    "near": 0.6340527203791659,
+    "near_same_height": 0.6131389398117172
+   },
+   "cos": {
+    "model": 0.4351714849472046,
+    "height": 0.21274250745773315,
+    "true_feature": 1.0,
+    "near": 0.43869128823280334,
+    "near_same_height": 0.43077751994132996
+   },
+   "cos_objects": {
+    "model": 0.4162256121635437,
+    "height": 0.24958309531211853,
+    "true_feature": 1.0,
+    "near": 0.32532960176467896,
+    "near_same_height": 0.32120659947395325
+   },
+   "name_objects": {
+    "model": 0.4013840830449827,
+    "height": 0.0,
+    "true_feature": 0.5501730103806228,
+    "near": 0.2975778546712803,
+    "near_same_height": 0.25259515570934254
+   }
+  },
+  {
+   "room": "10b17940-3938-2467-8a7a-958300ba83d3",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 9,
+   "new_voxels": 10383,
+   "object_voxels": 1213,
+   "occupied_frac": 0.4389868053549071,
+   "occ_iou": {
+    "model": 0.5737475510775258,
+    "height": 0.43748095479939053,
+    "near": 0.2695747399160431,
+    "near_same_height": 0.34234234234234234
+   },
+   "occ_auc": {
+    "model": 0.8555280250542836,
+    "height": 0.7069267071808847,
+    "near": 0.5829670230335946,
+    "near_same_height": 0.6393527392294263
+   },
+   "cos": {
+    "model": 0.43180137872695923,
+    "height": 0.4239836037158966,
+    "true_feature": 1.0,
+    "near": 0.2155992090702057,
+    "near_same_height": 0.29594436287879944
+   },
+   "cos_objects": {
+    "model": 0.3788332939147949,
+    "height": 0.36435994505882263,
+    "true_feature": 1.0,
+    "near": 0.12442292273044586,
+    "near_same_height": 0.19564341008663177
+   },
+   "name_objects": {
+    "model": 0.16240725474031328,
+    "height": 0.11129431162407255,
+    "true_feature": 0.5127782357790602,
+    "near": 0.09645507007419621,
+    "near_same_height": 0.11541632316570487
+   }
+  },
+  {
+   "room": "c7895f27-339c-2d13-836b-c12dca280261",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 15,
+   "new_voxels": 12901,
+   "object_voxels": 2273,
+   "occupied_frac": 0.39849624060150374,
+   "occ_iou": {
+    "model": 0.5391324305714942,
+    "height": 0.4177151059697712,
+    "near": 0.4502134692191158,
+    "near_same_height": 0.3970745086088679
+   },
+   "occ_auc": {
+    "model": 0.8555357601212809,
+    "height": 0.7382670295602163,
+    "near": 0.68133631589185,
+    "near_same_height": 0.6618289243337871
+   },
+   "cos": {
+    "model": 0.4112703502178192,
+    "height": 0.3817233741283417,
+    "true_feature": 1.0,
+    "near": 0.3852892518043518,
+    "near_same_height": 0.4196566045284271
+   },
+   "cos_objects": {
+    "model": 0.3872493803501129,
+    "height": 0.34003016352653503,
+    "true_feature": 1.0,
+    "near": 0.39150935411453247,
+    "near_same_height": 0.44432535767555237
+   },
+   "name_objects": {
+    "model": 0.24593048834139902,
+    "height": 0.09766827980642323,
+    "true_feature": 0.4610646722393313,
+    "near": 0.22041355037395513,
+    "near_same_height": 0.21997360316761988
+   }
+  },
+  {
+   "room": "38770ca1-86d7-27b8-8619-ab66f67d9adf",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 6618,
+   "object_voxels": 541,
+   "occupied_frac": 0.47401027500755516,
+   "occ_iou": {
+    "model": 0.5390781563126252,
+    "height": 0.47297729453149984,
+    "near": 0.38866613205025397,
+    "near_same_height": 0.3982142857142857
+   },
+   "occ_auc": {
+    "model": 0.7717959244487379,
+    "height": 0.6515944701676215,
+    "near": 0.6449934005787783,
+    "near_same_height": 0.6363369086723072
+   },
+   "cos": {
+    "model": 0.373003751039505,
+    "height": 0.3011350929737091,
+    "true_feature": 1.0,
+    "near": 0.2950385808944702,
+    "near_same_height": 0.29746168851852417
+   },
+   "cos_objects": {
+    "model": 0.3228495121002197,
+    "height": 0.16726408898830414,
+    "true_feature": 1.0,
+    "near": 0.18605628609657288,
+    "near_same_height": 0.2334914356470108
+   },
+   "name_objects": {
+    "model": 0.1866913123844732,
+    "height": 0.0,
+    "true_feature": 0.7911275415896488,
+    "near": 0.19038817005545286,
+    "near_same_height": 0.24214417744916822
+   }
+  },
+  {
+   "room": "137a8158-1db5-2cc0-8003-31c12610471e",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 16,
+   "new_voxels": 5441,
+   "object_voxels": 653,
+   "occupied_frac": 0.40415364822642896,
+   "occ_iou": {
+    "model": 0.5769549599336833,
+    "height": 0.39992096423631696,
+    "near": 0.48793859649122806,
+    "near_same_height": 0.4774544291653342
+   },
+   "occ_auc": {
+    "model": 0.886156822446634,
+    "height": 0.6747772317572426,
+    "near": 0.720727819470406,
+    "near_same_height": 0.696350957574513
+   },
+   "cos": {
+    "model": 0.3875637352466583,
+    "height": 0.3788977563381195,
+    "true_feature": 1.0,
+    "near": 0.31767764687538147,
+    "near_same_height": 0.33305034041404724
+   },
+   "cos_objects": {
+    "model": 0.36970072984695435,
+    "height": 0.31792211532592773,
+    "true_feature": 1.0,
+    "near": 0.30268755555152893,
+    "near_same_height": 0.30380943417549133
+   },
+   "name_objects": {
+    "model": 0.31852986217457885,
+    "height": 0.0,
+    "true_feature": 0.4349157733537519,
+    "near": 0.2557427258805513,
+    "near_same_height": 0.26339969372128635
+   }
+  },
+  {
+   "room": "d7d40d4e-7a5d-2b36-97e7-34324c52ac42",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 7,
+   "new_voxels": 7673,
+   "object_voxels": 30,
+   "occupied_frac": 0.3971067379121595,
+   "occ_iou": {
+    "model": 0.4485397469935968,
+    "height": 0.41122420130053716,
+    "near": 0.4487443392342528,
+    "near_same_height": 0.4231826130402198
+   },
+   "occ_auc": {
+    "model": 0.7899871674647272,
+    "height": 0.7291652921068983,
+    "near": 0.6619874523799287,
+    "near_same_height": 0.6746493294063846
+   },
+   "cos": {
+    "model": 0.32665523886680603,
+    "height": 0.3825637102127075,
+    "true_feature": 1.0,
+    "near": 0.3575695753097534,
+    "near_same_height": 0.41653820872306824
+   },
+   "cos_objects": {
+    "model": 0.23793771862983704,
+    "height": 0.17541933059692383,
+    "true_feature": 1.0,
+    "near": 0.23103980720043182,
+    "near_same_height": 0.35526975989341736
+   },
+   "name_objects": {
+    "model": 0.0,
+    "height": 0.0,
+    "true_feature": 0.9333333333333333,
+    "near": 0.2,
+    "near_same_height": 0.4
+   }
+  },
+  {
+   "room": "1d234022-e280-2b1a-8cec-e9787bb0d7b2",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 9,
+   "new_voxels": 4232,
+   "object_voxels": 198,
+   "occupied_frac": 0.5508034026465028,
+   "occ_iou": {
+    "model": 0.5709820265694191,
+    "height": 0.5451612903225806,
+    "near": 0.42305194805194807,
+    "near_same_height": 0.43510928961748635
+   },
+   "occ_auc": {
+    "model": 0.6437295866543631,
+    "height": 0.650824003533104,
+    "near": 0.5824922013769989,
+    "near_same_height": 0.6162506535994173
+   },
+   "cos": {
+    "model": 0.3730088174343109,
+    "height": 0.3258931338787079,
+    "true_feature": 1.0,
+    "near": 0.3471396565437317,
+    "near_same_height": 0.37353515625
+   },
+   "cos_objects": {
+    "model": 0.3372882008552551,
+    "height": 0.20905140042304993,
+    "true_feature": 1.0,
+    "near": 0.27597445249557495,
+    "near_same_height": 0.2622470259666443
+   },
+   "name_objects": {
+    "model": 0.16666666666666666,
+    "height": 0.0,
+    "true_feature": 0.6060606060606061,
+    "near": 0.10606060606060606,
+    "near_same_height": 0.04040404040404041
+   }
+  },
+  {
+   "room": "b05fdd8a-fca0-2d4f-8ac5-f6ae697787f5",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 8286,
+   "object_voxels": 1563,
+   "occupied_frac": 0.41105479121409605,
+   "occ_iou": {
+    "model": 0.5692117792276494,
+    "height": 0.41265562828905145,
+    "near": 0.4734268707482993,
+    "near_same_height": 0.4476865360566903
+   },
+   "occ_auc": {
+    "model": 0.8752604793373314,
+    "height": 0.584699523743057,
+    "near": 0.6939312736443883,
+    "near_same_height": 0.672702944658895
+   },
+   "cos": {
+    "model": 0.43182164430618286,
+    "height": 0.38614702224731445,
+    "true_feature": 1.0,
+    "near": 0.32061097025871277,
+    "near_same_height": 0.3316827118396759
+   },
+   "cos_objects": {
+    "model": 0.4176960587501526,
+    "height": 0.3230721950531006,
+    "true_feature": 1.0,
+    "near": 0.2990152835845947,
+    "near_same_height": 0.3098096549510956
+   },
+   "name_objects": {
+    "model": 0.34037108125399873,
+    "height": 0.003838771593090211,
+    "true_feature": 0.5700575815738963,
+    "near": 0.2763915547024952,
+    "near_same_height": 0.3723608445297505
+   }
+  },
+  {
+   "room": "5341b7e3-8a66-2cdd-8709-66a2159f0017",
+   "frames_seen": 20,
+   "scored_at_cm": 20,
+   "cases": 17,
+   "new_voxels": 6933,
+   "object_voxels": 1357,
+   "occupied_frac": 0.5101687581133708,
+   "occ_iou": {
+    "model": 0.6628001628001629,
+    "height": 0.502504933960832,
+    "near": 0.4692366607097268,
+    "near_same_height": 0.44199952164553935
+   },
+   "occ_auc": {
+    "model": 0.8739534328833369,
+    "height": 0.6395984499051421,
+    "near": 0.703876535883657,
+    "near_same_height": 0.6664209053009528
+   },
+   "cos": {
+    "model": 0.43961793184280396,
+    "height": 0.38184720277786255,
+    "true_feature": 1.0,
+    "near": 0.2977192997932434,
+    "near_same_height": 0.31356146931648254
+   },
+   "cos_objects": {
+    "model": 0.4146583676338196,
+    "height": 0.3257182240486145,
+    "true_feature": 1.0,
+    "near": 0.2473888248205185,
+    "near_same_height": 0.23566193878650665
+   },
+   "name_objects": {
+    "model": 0.288135593220339,
+    "height": 0.02210759027266028,
+    "true_feature": 0.6823876197494473,
+    "near": 0.23507737656595432,
+    "near_same_height": 0.15770081061164334
+   }
+  },
+  {
+   "room": "0cac7584-8d6f-2d13-8df8-c05e4307b418",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 96842,
+   "object_voxels": 6929,
+   "occupied_frac": 0.2648644183308895,
+   "occ_iou": {
+    "model": 0.44417259325302205,
+    "height": 0.27710458050531256,
+    "near": 0.3798255382331106,
+    "near_same_height": 0.34005264171534955
+   },
+   "occ_auc": {
+    "model": 0.8518043997978615,
+    "height": 0.63681483255779,
+    "near": 0.6965583019928867,
+    "near_same_height": 0.6617087158751657
+   },
+   "cos": {
+    "model": 0.4234452545642853,
+    "height": 0.40157029032707214,
+    "true_feature": 1.0,
+    "near": 0.25378212332725525,
+    "near_same_height": 0.29399746656417847
+   },
+   "cos_objects": {
+    "model": 0.38026800751686096,
+    "height": 0.30296042561531067,
+    "true_feature": 1.0,
+    "near": 0.26503902673721313,
+    "near_same_height": 0.29233449697494507
+   },
+   "name_objects": {
+    "model": 0.25386058594313754,
+    "height": 0.0,
+    "true_feature": 0.795785827680762,
+    "near": 0.2893635445230192,
+    "near_same_height": 0.22932602107086159
+   }
+  },
+  {
+   "room": "ab835fae-54c6-29a1-995e-b06cfc555786",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 34246,
+   "object_voxels": 1478,
+   "occupied_frac": 0.40720084097412834,
+   "occ_iou": {
+    "model": 0.454027384685994,
+    "height": 0.31048852738866295,
+    "near": 0.31715191697895645,
+    "near_same_height": 0.33947487323660824
+   },
+   "occ_auc": {
+    "model": 0.7387607631004935,
+    "height": 0.615136242222179,
+    "near": 0.6134994365632653,
+    "near_same_height": 0.595316882849296
+   },
+   "cos": {
+    "model": 0.45196351408958435,
+    "height": 0.2886700928211212,
+    "true_feature": 1.0,
+    "near": 0.3902576267719269,
+    "near_same_height": 0.39588141441345215
+   },
+   "cos_objects": {
+    "model": 0.4329391419887543,
+    "height": 0.18094010651111603,
+    "true_feature": 1.0,
+    "near": 0.4180239737033844,
+    "near_same_height": 0.3920469880104065
+   },
+   "name_objects": {
+    "model": 0.4485791610284168,
+    "height": 0.0,
+    "true_feature": 0.8863328822733424,
+    "near": 0.5108254397834912,
+    "near_same_height": 0.4546684709066306
+   }
+  },
+  {
+   "room": "4238490c-60a7-271e-9f38-3c651e3b3912",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 25331,
+   "object_voxels": 2053,
+   "occupied_frac": 0.451738975958312,
+   "occ_iou": {
+    "model": 0.5052552552552553,
+    "height": 0.3426532973389896,
+    "near": 0.4164175047567274,
+    "near_same_height": 0.4394001523050788
+   },
+   "occ_auc": {
+    "model": 0.7672607089849468,
+    "height": 0.6196849738294113,
+    "near": 0.6499264090627922,
+    "near_same_height": 0.6251339916218677
+   },
+   "cos": {
+    "model": 0.33835503458976746,
+    "height": 0.24342100322246552,
+    "true_feature": 1.0,
+    "near": 0.2966367304325104,
+    "near_same_height": 0.28917065262794495
+   },
+   "cos_objects": {
+    "model": 0.3323971927165985,
+    "height": 0.20111319422721863,
+    "true_feature": 1.0,
+    "near": 0.31286925077438354,
+    "near_same_height": 0.29786258935928345
+   },
+   "name_objects": {
+    "model": 0.20603994154895275,
+    "height": 0.0,
+    "true_feature": 0.5698977106673161,
+    "near": 0.20896249391134925,
+    "near_same_height": 0.21285923039454457
+   }
+  },
+  {
+   "room": "6bde60cb-9162-246f-8cf5-d04f7426e56f",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 11,
+   "new_voxels": 55209,
+   "object_voxels": 4625,
+   "occupied_frac": 0.2572044413048597,
+   "occ_iou": {
+    "model": 0.47572722018878827,
+    "height": 0.32593711022123023,
+    "near": 0.36851938346567026,
+    "near_same_height": 0.37528961180197645
+   },
+   "occ_auc": {
+    "model": 0.8761530215455969,
+    "height": 0.7273850037727893,
+    "near": 0.694942361501546,
+    "near_same_height": 0.6947465267843987
+   },
+   "cos": {
+    "model": 0.4550919532775879,
+    "height": 0.3407658040523529,
+    "true_feature": 1.0,
+    "near": 0.35729148983955383,
+    "near_same_height": 0.4014125168323517
+   },
+   "cos_objects": {
+    "model": 0.4771973192691803,
+    "height": 0.34459102153778076,
+    "true_feature": 1.0,
+    "near": 0.4313642084598541,
+    "near_same_height": 0.5045557618141174
+   },
+   "name_objects": {
+    "model": 0.30724324324324326,
+    "height": 0.09513513513513513,
+    "true_feature": 0.5794594594594594,
+    "near": 0.4043243243243243,
+    "near_same_height": 0.43286486486486486
+   }
+  },
+  {
+   "room": "b1f23308-d255-2761-94da-981d962c6bf8",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 11,
+   "new_voxels": 47811,
+   "object_voxels": 703,
+   "occupied_frac": 0.208424839472088,
+   "occ_iou": {
+    "model": 0.44753386148734986,
+    "height": 0.3000204652431953,
+    "near": 0.3059089233038348,
+    "near_same_height": 0.5880016549441456
+   },
+   "occ_auc": {
+    "model": 0.921794952735674,
+    "height": 0.8654168533480775,
+    "near": 0.6780322008496736,
+    "near_same_height": 0.828539673776041
+   },
+   "cos": {
+    "model": 0.4241425096988678,
+    "height": 0.3339802622795105,
+    "true_feature": 1.0,
+    "near": 0.4325079619884491,
+    "near_same_height": 0.4396350681781769
+   },
+   "cos_objects": {
+    "model": 0.4673728346824646,
+    "height": 0.3968070149421692,
+    "true_feature": 1.0,
+    "near": 0.35006827116012573,
+    "near_same_height": 0.37984946370124817
+   },
+   "name_objects": {
+    "model": 0.5590327169274538,
+    "height": 0.6657183499288762,
+    "true_feature": 0.8733997155049786,
+    "near": 0.4011379800853485,
+    "near_same_height": 0.4267425320056899
+   }
+  },
+  {
+   "room": "4d3d82b0-8cf4-2e04-80a8-c955ea964c2f",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 50920,
+   "object_voxels": 4366,
+   "occupied_frac": 0.3779654359780047,
+   "occ_iou": {
+    "model": 0.44353070175438597,
+    "height": 0.32191428361390867,
+    "near": 0.32357032748054293,
+    "near_same_height": 0.33834281072298944
+   },
+   "occ_auc": {
+    "model": 0.7360993208236688,
+    "height": 0.6201447602327648,
+    "near": 0.6075373772179796,
+    "near_same_height": 0.5971279712812089
+   },
+   "cos": {
+    "model": 0.40354830026626587,
+    "height": 0.2758100628852844,
+    "true_feature": 1.0,
+    "near": 0.3423311412334442,
+    "near_same_height": 0.3482290804386139
+   },
+   "cos_objects": {
+    "model": 0.3953421115875244,
+    "height": 0.17225921154022217,
+    "true_feature": 1.0,
+    "near": 0.3418402075767517,
+    "near_same_height": 0.3498918414115906
+   },
+   "name_objects": {
+    "model": 0.3962437013284471,
+    "height": 0.0,
+    "true_feature": 0.9095281722400367,
+    "near": 0.35570316078790654,
+    "near_same_height": 0.4033440219880898
+   }
+  },
+  {
+   "room": "e61b0e04-bada-2f31-82d6-72831a602ba7",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 154675,
+   "object_voxels": 12503,
+   "occupied_frac": 0.26844674317116535,
+   "occ_iou": {
+    "model": 0.42577768368683594,
+    "height": 0.31945242698155596,
+    "near": 0.30166253979483554,
+    "near_same_height": 0.3134143726599482
+   },
+   "occ_auc": {
+    "model": 0.8285055668651722,
+    "height": 0.6969824709106028,
+    "near": 0.6279102176620226,
+    "near_same_height": 0.644388526529921
+   },
+   "cos": {
+    "model": 0.3758697509765625,
+    "height": 0.34145528078079224,
+    "true_feature": 1.0,
+    "near": 0.2513216435909271,
+    "near_same_height": 0.25772058963775635
+   },
+   "cos_objects": {
+    "model": 0.3460223078727722,
+    "height": 0.29880860447883606,
+    "true_feature": 1.0,
+    "near": 0.26246654987335205,
+    "near_same_height": 0.2693009078502655
+   },
+   "name_objects": {
+    "model": 0.2430616652003519,
+    "height": 0.14172598576341677,
+    "true_feature": 0.7081500439894425,
+    "near": 0.2153083260017596,
+    "near_same_height": 0.20699032232264256
+   }
+  },
+  {
+   "room": "c7895f7c-339c-2d13-819f-3bb0b26c91f6",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 15,
+   "new_voxels": 40884,
+   "object_voxels": 3379,
+   "occupied_frac": 0.34079346443596514,
+   "occ_iou": {
+    "model": 0.46468734191991906,
+    "height": 0.2632322980333458,
+    "near": 0.31179422835633624,
+    "near_same_height": 0.29482008067414833
+   },
+   "occ_auc": {
+    "model": 0.8155282822349887,
+    "height": 0.5627933352404906,
+    "near": 0.5824351509710906,
+    "near_same_height": 0.5588700516094874
+   },
+   "cos": {
+    "model": 0.3642042279243469,
+    "height": 0.3455137312412262,
+    "true_feature": 1.0,
+    "near": 0.2667466700077057,
+    "near_same_height": 0.2845469117164612
+   },
+   "cos_objects": {
+    "model": 0.35632747411727905,
+    "height": 0.3037393093109131,
+    "true_feature": 1.0,
+    "near": 0.3050009608268738,
+    "near_same_height": 0.3032950460910797
+   },
+   "name_objects": {
+    "model": 0.20509026339153597,
+    "height": 0.0,
+    "true_feature": 0.5560816809707014,
+    "near": 0.18023083752589525,
+    "near_same_height": 0.18023083752589525
+   }
+  },
+  {
+   "room": "0cac75dc-8d6f-2d13-8d08-9c497bd6acdc",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 11,
+   "new_voxels": 87333,
+   "object_voxels": 10712,
+   "occupied_frac": 0.2862606345825747,
+   "occ_iou": {
+    "model": 0.41128024420724835,
+    "height": 0.2880486818868487,
+    "near": 0.31909547738693467,
+    "near_same_height": 0.3038342680553966
+   },
+   "occ_auc": {
+    "model": 0.799886160460751,
+    "height": 0.6363260853801358,
+    "near": 0.6248423005470618,
+    "near_same_height": 0.6155795193557185
+   },
+   "cos": {
+    "model": 0.37071216106414795,
+    "height": 0.3629460036754608,
+    "true_feature": 1.0,
+    "near": 0.20264461636543274,
+    "near_same_height": 0.21930062770843506
+   },
+   "cos_objects": {
+    "model": 0.35112321376800537,
+    "height": 0.3242133855819702,
+    "true_feature": 1.0,
+    "near": 0.19202396273612976,
+    "near_same_height": 0.21749554574489594
+   },
+   "name_objects": {
+    "model": 0.20640403286034353,
+    "height": 0.013162808065720687,
+    "true_feature": 0.6385362210604929,
+    "near": 0.10408887229275579,
+    "near_same_height": 0.11650485436893204
+   }
+  },
+  {
+   "room": "6bde6081-9162-246f-8c4e-ffaf709d17b1",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 10,
+   "new_voxels": 76849,
+   "object_voxels": 3757,
+   "occupied_frac": 0.2375437546357142,
+   "occ_iou": {
+    "model": 0.44157246499072045,
+    "height": 0.2922220462105954,
+    "near": 0.37222096188747733,
+    "near_same_height": 0.34909668727762616
+   },
+   "occ_auc": {
+    "model": 0.8417697021952764,
+    "height": 0.7410803997186064,
+    "near": 0.7143750928998137,
+    "near_same_height": 0.6855457991605293
+   },
+   "cos": {
+    "model": 0.4229296147823334,
+    "height": 0.3661563992500305,
+    "true_feature": 1.0,
+    "near": 0.3268275558948517,
+    "near_same_height": 0.35375893115997314
+   },
+   "cos_objects": {
+    "model": 0.4098668694496155,
+    "height": 0.33844244480133057,
+    "true_feature": 1.0,
+    "near": 0.3360145092010498,
+    "near_same_height": 0.4139476716518402
+   },
+   "name_objects": {
+    "model": 0.36225712004258714,
+    "height": 0.1085972850678733,
+    "true_feature": 0.48682459409103007,
+    "near": 0.328719723183391,
+    "near_same_height": 0.382486026084642
+   }
+  },
+  {
+   "room": "280d8ebb-6cc6-2788-9153-98959a2da801",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 82644,
+   "object_voxels": 4497,
+   "occupied_frac": 0.297541261313586,
+   "occ_iou": {
+    "model": 0.44743743099006256,
+    "height": 0.34653881739423,
+    "near": 0.37765215658930174,
+    "near_same_height": 0.37512096879658935
+   },
+   "occ_auc": {
+    "model": 0.8326697074800702,
+    "height": 0.7028308529004414,
+    "near": 0.6742922195267065,
+    "near_same_height": 0.6741199408894073
+   },
+   "cos": {
+    "model": 0.35945993661880493,
+    "height": 0.3363635241985321,
+    "true_feature": 1.0,
+    "near": 0.32803666591644287,
+    "near_same_height": 0.31857091188430786
+   },
+   "cos_objects": {
+    "model": 0.38352301716804504,
+    "height": 0.29721760749816895,
+    "true_feature": 1.0,
+    "near": 0.3611268103122711,
+    "near_same_height": 0.37588343024253845
+   },
+   "name_objects": {
+    "model": 0.17055814987769624,
+    "height": 0.03024238381142984,
+    "true_feature": 0.49054925505892816,
+    "near": 0.16299755392483878,
+    "near_same_height": 0.1534356237491661
+   }
+  },
+  {
+   "room": "1d233fe8-e280-2b1a-8fac-c3646a1cd64a",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 17,
+   "new_voxels": 40752,
+   "object_voxels": 1531,
+   "occupied_frac": 0.3819444444444444,
+   "occ_iou": {
+    "model": 0.4500016495661641,
+    "height": 0.33148287960207845,
+    "near": 0.3003533568904594,
+    "near_same_height": 0.2928276451321973
+   },
+   "occ_auc": {
+    "model": 0.7351897750218663,
+    "height": 0.6190138432689241,
+    "near": 0.586651844205344,
+    "near_same_height": 0.5889459569691435
+   },
+   "cos": {
+    "model": 0.41916969418525696,
+    "height": 0.3163791000843048,
+    "true_feature": 1.0,
+    "near": 0.3362157344818115,
+    "near_same_height": 0.3364313542842865
+   },
+   "cos_objects": {
+    "model": 0.38451406359672546,
+    "height": 0.2373313158750534,
+    "true_feature": 1.0,
+    "near": 0.2879975438117981,
+    "near_same_height": 0.2821963429450989
+   },
+   "name_objects": {
+    "model": 0.23448726322664926,
+    "height": 0.0,
+    "true_feature": 0.36969301110385366,
+    "near": 0.10516002612671456,
+    "near_same_height": 0.10581319399085565
+   }
+  },
+  {
+   "room": "4138582f-a238-2435-8332-6902542c2823",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 51033,
+   "object_voxels": 1961,
+   "occupied_frac": 0.2546195598926185,
+   "occ_iou": {
+    "model": 0.3890714096899664,
+    "height": 0.2593867213178145,
+    "near": 0.3311976079876128,
+    "near_same_height": 0.3012745618693574
+   },
+   "occ_auc": {
+    "model": 0.8106646260422201,
+    "height": 0.6257921759479346,
+    "near": 0.6633039269584969,
+    "near_same_height": 0.6415823140984374
+   },
+   "cos": {
+    "model": 0.3747352957725525,
+    "height": 0.35021403431892395,
+    "true_feature": 1.0,
+    "near": 0.31194478273391724,
+    "near_same_height": 0.31042489409446716
+   },
+   "cos_objects": {
+    "model": 0.35256147384643555,
+    "height": 0.3373459577560425,
+    "true_feature": 1.0,
+    "near": 0.30743858218193054,
+    "near_same_height": 0.2854115664958954
+   },
+   "name_objects": {
+    "model": 0.24885262621111678,
+    "height": 0.15655277919428862,
+    "true_feature": 0.17491075981642018,
+    "near": 0.05813360530341662,
+    "near_same_height": 0.05558388577256502
+   }
+  },
+  {
+   "room": "43b8cae1-6678-2e38-9865-c19c07c25015",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 75196,
+   "object_voxels": 5950,
+   "occupied_frac": 0.2937656258311612,
+   "occ_iou": {
+    "model": 0.42420620326100283,
+    "height": 0.31262014394921545,
+    "near": 0.3583039864769686,
+    "near_same_height": 0.35695251937984496
+   },
+   "occ_auc": {
+    "model": 0.8261533327853887,
+    "height": 0.6722772103153976,
+    "near": 0.6616579690282478,
+    "near_same_height": 0.6638725112191805
+   },
+   "cos": {
+    "model": 0.3688865602016449,
+    "height": 0.37138259410858154,
+    "true_feature": 1.0,
+    "near": 0.2890949547290802,
+    "near_same_height": 0.3114531934261322
+   },
+   "cos_objects": {
+    "model": 0.312836617231369,
+    "height": 0.2921932339668274,
+    "true_feature": 1.0,
+    "near": 0.2816590964794159,
+    "near_same_height": 0.3016894459724426
+   },
+   "name_objects": {
+    "model": 0.25176470588235295,
+    "height": 0.11310924369747899,
+    "true_feature": 0.5257142857142857,
+    "near": 0.1689075630252101,
+    "near_same_height": 0.14403361344537816
+   }
+  },
+  {
+   "room": "4a9a43d2-7736-2874-874d-d0fad0570e19",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 25385,
+   "object_voxels": 2856,
+   "occupied_frac": 0.3750640141816033,
+   "occ_iou": {
+    "model": 0.4834093500570125,
+    "height": 0.2028387968908415,
+    "near": 0.4236342559049413,
+    "near_same_height": 0.41581068781692887
+   },
+   "occ_auc": {
+    "model": 0.7996452443448124,
+    "height": 0.5072943402759185,
+    "near": 0.6721299429511736,
+    "near_same_height": 0.6511626626715699
+   },
+   "cos": {
+    "model": 0.3919666111469269,
+    "height": 0.28686532378196716,
+    "true_feature": 1.0,
+    "near": 0.3894413411617279,
+    "near_same_height": 0.38441720604896545
+   },
+   "cos_objects": {
+    "model": 0.36167097091674805,
+    "height": 0.21120193600654602,
+    "true_feature": 1.0,
+    "near": 0.38308951258659363,
+    "near_same_height": 0.3719664216041565
+   },
+   "name_objects": {
+    "model": 0.3333333333333333,
+    "height": 0.0,
+    "true_feature": 0.5476190476190477,
+    "near": 0.22198879551820727,
+    "near_same_height": 0.3077731092436975
+   }
+  },
+  {
+   "room": "ddc73797-765b-241a-9e2c-097c5989baf6",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 84012,
+   "object_voxels": 8619,
+   "occupied_frac": 0.28203113840879873,
+   "occ_iou": {
+    "model": 0.3952356910083995,
+    "height": 0.320218535492005,
+    "near": 0.33192417837174415,
+    "near_same_height": 0.32261356565028004
+   },
+   "occ_auc": {
+    "model": 0.7966514369259485,
+    "height": 0.6753285143535133,
+    "near": 0.6398713181243486,
+    "near_same_height": 0.6368904676909855
+   },
+   "cos": {
+    "model": 0.41722655296325684,
+    "height": 0.36738455295562744,
+    "true_feature": 1.0,
+    "near": 0.29215413331985474,
+    "near_same_height": 0.2909556031227112
+   },
+   "cos_objects": {
+    "model": 0.42936909198760986,
+    "height": 0.3483365774154663,
+    "true_feature": 1.0,
+    "near": 0.29325592517852783,
+    "near_same_height": 0.3008987307548523
+   },
+   "name_objects": {
+    "model": 0.3517809490660169,
+    "height": 0.12449240051050006,
+    "true_feature": 0.650887573964497,
+    "near": 0.17612252001392273,
+    "near_same_height": 0.17008933751015198
+   }
+  },
+  {
+   "room": "742e8f15-be0a-294e-9ebb-6c72dbcb9662",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 58527,
+   "object_voxels": 2706,
+   "occupied_frac": 0.325131990363422,
+   "occ_iou": {
+    "model": 0.4523963921476154,
+    "height": 0.3325256290773532,
+    "near": 0.39787847200932003,
+    "near_same_height": 0.38141140925113304
+   },
+   "occ_auc": {
+    "model": 0.822843592865862,
+    "height": 0.6711669879926496,
+    "near": 0.6689844650314147,
+    "near_same_height": 0.6675711022297195
+   },
+   "cos": {
+    "model": 0.3803069591522217,
+    "height": 0.3504409193992615,
+    "true_feature": 1.0,
+    "near": 0.28099527955055237,
+    "near_same_height": 0.27170777320861816
+   },
+   "cos_objects": {
+    "model": 0.3672323226928711,
+    "height": 0.29161933064460754,
+    "true_feature": 1.0,
+    "near": 0.23960958421230316,
+    "near_same_height": 0.24345150589942932
+   },
+   "name_objects": {
+    "model": 0.1426459719142646,
+    "height": 0.0,
+    "true_feature": 0.7446415373244641,
+    "near": 0.18292682926829268,
+    "near_same_height": 0.14116777531411678
+   }
+  },
+  {
+   "room": "fcf66d7b-622d-291c-86b8-7db96aebcee3",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 11,
+   "new_voxels": 32107,
+   "object_voxels": 2965,
+   "occupied_frac": 0.40601737938767246,
+   "occ_iou": {
+    "model": 0.5017506680180596,
+    "height": 0.36013079264855113,
+    "near": 0.39052116124519065,
+    "near_same_height": 0.3331479421579533
+   },
+   "occ_auc": {
+    "model": 0.7887488604822577,
+    "height": 0.6652629314055813,
+    "near": 0.6489773405974789,
+    "near_same_height": 0.6242922959083681
+   },
+   "cos": {
+    "model": 0.4100228250026703,
+    "height": 0.286138117313385,
+    "true_feature": 1.0,
+    "near": 0.32221555709838867,
+    "near_same_height": 0.3271215558052063
+   },
+   "cos_objects": {
+    "model": 0.3966435492038727,
+    "height": 0.22458282113075256,
+    "true_feature": 1.0,
+    "near": 0.35456934571266174,
+    "near_same_height": 0.34866634011268616
+   },
+   "name_objects": {
+    "model": 0.33086003372681283,
+    "height": 0.0,
+    "true_feature": 0.7986509274873524,
+    "near": 0.32984822934232716,
+    "near_same_height": 0.3467116357504216
+   }
+  },
+  {
+   "room": "75c25975-9ca2-2844-9769-84677f46d4cf",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 11,
+   "new_voxels": 66495,
+   "object_voxels": 7969,
+   "occupied_frac": 0.2907436649372133,
+   "occ_iou": {
+    "model": 0.45692610693704866,
+    "height": 0.29972554339253604,
+    "near": 0.30556657411080257,
+    "near_same_height": 0.27499222636815923
+   },
+   "occ_auc": {
+    "model": 0.8311431419336944,
+    "height": 0.6541989363990584,
+    "near": 0.6437253236363998,
+    "near_same_height": 0.615179065325488
+   },
+   "cos": {
+    "model": 0.3726235032081604,
+    "height": 0.35719990730285645,
+    "true_feature": 1.0,
+    "near": 0.21742883324623108,
+    "near_same_height": 0.26310446858406067
+   },
+   "cos_objects": {
+    "model": 0.39065244793891907,
+    "height": 0.3715510368347168,
+    "true_feature": 1.0,
+    "near": 0.27647635340690613,
+    "near_same_height": 0.30737149715423584
+   },
+   "name_objects": {
+    "model": 0.27494039402685405,
+    "height": 0.0,
+    "true_feature": 0.6259254611620028,
+    "near": 0.1630066507717405,
+    "near_same_height": 0.1879784163634082
+   }
+  },
+  {
+   "room": "5341b79f-8a66-2cdd-84d5-6dba6525dd75",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 14,
+   "new_voxels": 29517,
+   "object_voxels": 1828,
+   "occupied_frac": 0.400718230172443,
+   "occ_iou": {
+    "model": 0.41784346823665036,
+    "height": 0.2815908013276434,
+    "near": 0.3755895017428747,
+    "near_same_height": 0.3830485237232532
+   },
+   "occ_auc": {
+    "model": 0.671124224193484,
+    "height": 0.5821233294076804,
+    "near": 0.5926470828898803,
+    "near_same_height": 0.5877507483648312
+   },
+   "cos": {
+    "model": 0.3427480161190033,
+    "height": 0.25123798847198486,
+    "true_feature": 1.0,
+    "near": 0.26423344016075134,
+    "near_same_height": 0.26403048634529114
+   },
+   "cos_objects": {
+    "model": 0.3266952335834503,
+    "height": 0.23942963778972626,
+    "true_feature": 1.0,
+    "near": 0.21552854776382446,
+    "near_same_height": 0.211664617061615
+   },
+   "name_objects": {
+    "model": 0.10339168490153172,
+    "height": 0.0,
+    "true_feature": 0.6772428884026258,
+    "near": 0.12144420131291028,
+    "near_same_height": 0.09956236323851203
+   }
+  },
+  {
+   "room": "321c8680-a5a8-2a84-85c2-816a26d59516",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 47641,
+   "object_voxels": 3800,
+   "occupied_frac": 0.36267080875716295,
+   "occ_iou": {
+    "model": 0.45491001889106153,
+    "height": 0.294771841320798,
+    "near": 0.3416336979287875,
+    "near_same_height": 0.3652951306195728
+   },
+   "occ_auc": {
+    "model": 0.7860163618014974,
+    "height": 0.6255658844987648,
+    "near": 0.6148517492494462,
+    "near_same_height": 0.6235960683881837
+   },
+   "cos": {
+    "model": 0.4199635982513428,
+    "height": 0.2960023283958435,
+    "true_feature": 1.0,
+    "near": 0.3555143475532532,
+    "near_same_height": 0.3638138175010681
+   },
+   "cos_objects": {
+    "model": 0.4631336033344269,
+    "height": 0.2705603241920471,
+    "true_feature": 1.0,
+    "near": 0.4342007339000702,
+    "near_same_height": 0.4422968626022339
+   },
+   "name_objects": {
+    "model": 0.30157894736842106,
+    "height": 0.0,
+    "true_feature": 0.5381578947368421,
+    "near": 0.2984210526315789,
+    "near_same_height": 0.28342105263157896
+   }
+  },
+  {
+   "room": "c92fb5b5-f771-2064-8570-dbe16cb33764",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 22923,
+   "object_voxels": 1153,
+   "occupied_frac": 0.4725821227588012,
+   "occ_iou": {
+    "model": 0.5775551823416507,
+    "height": 0.321010101010101,
+    "near": 0.3576404664546418,
+    "near_same_height": 0.35695224719101126
+   },
+   "occ_auc": {
+    "model": 0.7801266837987074,
+    "height": 0.5825866640523469,
+    "near": 0.6198523649935554,
+    "near_same_height": 0.5937056471369191
+   },
+   "cos": {
+    "model": 0.44671815633773804,
+    "height": 0.20402157306671143,
+    "true_feature": 1.0,
+    "near": 0.42245423793792725,
+    "near_same_height": 0.42012524604797363
+   },
+   "cos_objects": {
+    "model": 0.4070800244808197,
+    "height": 0.2385532557964325,
+    "true_feature": 1.0,
+    "near": 0.35208120942115784,
+    "near_same_height": 0.3470667600631714
+   },
+   "name_objects": {
+    "model": 0.35819601040763227,
+    "height": 0.0,
+    "true_feature": 0.5706851691240243,
+    "near": 0.3313096270598439,
+    "near_same_height": 0.2541196877710321
+   }
+  },
+  {
+   "room": "10b17940-3938-2467-8a7a-958300ba83d3",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 10,
+   "new_voxels": 97824,
+   "object_voxels": 5157,
+   "occupied_frac": 0.25450809617271836,
+   "occ_iou": {
+    "model": 0.44056919025383406,
+    "height": 0.3004247650920324,
+    "near": 0.2350227355703807,
+    "near_same_height": 0.2993485835479473
+   },
+   "occ_auc": {
+    "model": 0.8524758556874437,
+    "height": 0.6806620106464782,
+    "near": 0.6063344003333472,
+    "near_same_height": 0.6428276436059186
+   },
+   "cos": {
+    "model": 0.4226253032684326,
+    "height": 0.4088022708892822,
+    "true_feature": 1.0,
+    "near": 0.18337062001228333,
+    "near_same_height": 0.25395989418029785
+   },
+   "cos_objects": {
+    "model": 0.3842261731624603,
+    "height": 0.3552742600440979,
+    "true_feature": 1.0,
+    "near": 0.14248815178871155,
+    "near_same_height": 0.20436842739582062
+   },
+   "name_objects": {
+    "model": 0.15803761877060307,
+    "height": 0.046150862904789605,
+    "true_feature": 0.5679658716307932,
+    "near": 0.13399263137483033,
+    "near_same_height": 0.14388210199728524
+   }
+  },
+  {
+   "room": "c7895f27-339c-2d13-836b-c12dca280261",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 17,
+   "new_voxels": 114568,
+   "object_voxels": 10974,
+   "occupied_frac": 0.27742476084072343,
+   "occ_iou": {
+    "model": 0.42396494679424124,
+    "height": 0.3551293315265141,
+    "near": 0.34467392567907934,
+    "near_same_height": 0.33193317883352647
+   },
+   "occ_auc": {
+    "model": 0.8200054517116576,
+    "height": 0.7452900854549982,
+    "near": 0.6600882694027359,
+    "near_same_height": 0.6580799892899024
+   },
+   "cos": {
+    "model": 0.41106829047203064,
+    "height": 0.3842028081417084,
+    "true_feature": 1.0,
+    "near": 0.3432002365589142,
+    "near_same_height": 0.37211087346076965
+   },
+   "cos_objects": {
+    "model": 0.3926566243171692,
+    "height": 0.34595987200737,
+    "true_feature": 1.0,
+    "near": 0.3700542151927948,
+    "near_same_height": 0.3778962194919586
+   },
+   "name_objects": {
+    "model": 0.2943320575906688,
+    "height": 0.12456715873883725,
+    "true_feature": 0.5317113176599234,
+    "near": 0.2819391288500091,
+    "near_same_height": 0.23564789502460362
+   }
+  },
+  {
+   "room": "38770ca1-86d7-27b8-8619-ab66f67d9adf",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 52131,
+   "object_voxels": 2846,
+   "occupied_frac": 0.31455372043505786,
+   "occ_iou": {
+    "model": 0.4112953497070191,
+    "height": 0.2937948675633303,
+    "near": 0.33374737244410474,
+    "near_same_height": 0.31665575201920976
+   },
+   "occ_auc": {
+    "model": 0.7762057094815576,
+    "height": 0.6380235825825974,
+    "near": 0.649571026172699,
+    "near_same_height": 0.6301047292565201
+   },
+   "cos": {
+    "model": 0.3662785589694977,
+    "height": 0.29157504439353943,
+    "true_feature": 1.0,
+    "near": 0.28976762294769287,
+    "near_same_height": 0.31063559651374817
+   },
+   "cos_objects": {
+    "model": 0.3528710901737213,
+    "height": 0.18074573576450348,
+    "true_feature": 1.0,
+    "near": 0.2363748997449875,
+    "near_same_height": 0.2630503177642822
+   },
+   "name_objects": {
+    "model": 0.31096275474349966,
+    "height": 0.0,
+    "true_feature": 0.814476458186929,
+    "near": 0.24631061138439916,
+    "near_same_height": 0.21187631763879128
+   }
+  },
+  {
+   "room": "137a8158-1db5-2cc0-8003-31c12610471e",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 43242,
+   "object_voxels": 3266,
+   "occupied_frac": 0.28141621571620185,
+   "occ_iou": {
+    "model": 0.44376970146486183,
+    "height": 0.3008149568552253,
+    "near": 0.4075354655005847,
+    "near_same_height": 0.3225635593220339
+   },
+   "occ_auc": {
+    "model": 0.8391483686882972,
+    "height": 0.6364295290292645,
+    "near": 0.7086690349499909,
+    "near_same_height": 0.6261659190750337
+   },
+   "cos": {
+    "model": 0.34060510993003845,
+    "height": 0.3421144187450409,
+    "true_feature": 1.0,
+    "near": 0.31201159954071045,
+    "near_same_height": 0.30797964334487915
+   },
+   "cos_objects": {
+    "model": 0.3248138427734375,
+    "height": 0.28087374567985535,
+    "true_feature": 1.0,
+    "near": 0.31943511962890625,
+    "near_same_height": 0.28877192735671997
+   },
+   "name_objects": {
+    "model": 0.17819963257807717,
+    "height": 0.0,
+    "true_feature": 0.45376607470912433,
+    "near": 0.17513778322106552,
+    "near_same_height": 0.16656460502143294
+   }
+  },
+  {
+   "room": "d7d40d4e-7a5d-2b36-97e7-34324c52ac42",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 9,
+   "new_voxels": 73290,
+   "object_voxels": 252,
+   "occupied_frac": 0.24579069450129623,
+   "occ_iou": {
+    "model": 0.31868131868131866,
+    "height": 0.3086837606837607,
+    "near": 0.30326970114425483,
+    "near_same_height": 0.32073070300217116
+   },
+   "occ_auc": {
+    "model": 0.7586557950525218,
+    "height": 0.7157288794076453,
+    "near": 0.6406119658739186,
+    "near_same_height": 0.6591190344890431
+   },
+   "cos": {
+    "model": 0.3286345303058624,
+    "height": 0.3607643246650696,
+    "true_feature": 1.0,
+    "near": 0.37591180205345154,
+    "near_same_height": 0.3861076235771179
+   },
+   "cos_objects": {
+    "model": 0.29746222496032715,
+    "height": 0.21006318926811218,
+    "true_feature": 1.0,
+    "near": 0.3692084550857544,
+    "near_same_height": 0.4157046973705292
+   },
+   "name_objects": {
+    "model": 0.03968253968253968,
+    "height": 0.0,
+    "true_feature": 0.9563492063492064,
+    "near": 0.35714285714285715,
+    "near_same_height": 0.30158730158730157
+   }
+  },
+  {
+   "room": "1d234022-e280-2b1a-8cec-e9787bb0d7b2",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 10,
+   "new_voxels": 34522,
+   "object_voxels": 795,
+   "occupied_frac": 0.35693181159840104,
+   "occ_iou": {
+    "model": 0.4069486763483835,
+    "height": 0.33059356235849985,
+    "near": 0.3353846153846154,
+    "near_same_height": 0.3577907134154596
+   },
+   "occ_auc": {
+    "model": 0.6863967564789266,
+    "height": 0.6385557510115212,
+    "near": 0.6037123302494185,
+    "near_same_height": 0.600142501290448
+   },
+   "cos": {
+    "model": 0.3768073320388794,
+    "height": 0.31462153792381287,
+    "true_feature": 1.0,
+    "near": 0.3084961175918579,
+    "near_same_height": 0.31369519233703613
+   },
+   "cos_objects": {
+    "model": 0.32656925916671753,
+    "height": 0.18663471937179565,
+    "true_feature": 1.0,
+    "near": 0.2651876211166382,
+    "near_same_height": 0.2524539530277252
+   },
+   "name_objects": {
+    "model": 0.14088050314465408,
+    "height": 0.0,
+    "true_feature": 0.6012578616352201,
+    "near": 0.2528301886792453,
+    "near_same_height": 0.23647798742138365
+   }
+  },
+  {
+   "room": "b05fdd8a-fca0-2d4f-8ac5-f6ae697787f5",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 70917,
+   "object_voxels": 7849,
+   "occupied_frac": 0.2784522751949462,
+   "occ_iou": {
+    "model": 0.4545403744062587,
+    "height": 0.2277064122381536,
+    "near": 0.38851551690057323,
+    "near_same_height": 0.342383884961927
+   },
+   "occ_auc": {
+    "model": 0.8505689927554246,
+    "height": 0.586081007508318,
+    "near": 0.6949576056402132,
+    "near_same_height": 0.6566267594232569
+   },
+   "cos": {
+    "model": 0.39737197756767273,
+    "height": 0.3750511705875397,
+    "true_feature": 1.0,
+    "near": 0.2682926654815674,
+    "near_same_height": 0.27076154947280884
+   },
+   "cos_objects": {
+    "model": 0.38690170645713806,
+    "height": 0.32542356848716736,
+    "true_feature": 1.0,
+    "near": 0.26009705662727356,
+    "near_same_height": 0.2571524679660797
+   },
+   "name_objects": {
+    "model": 0.3251369601223086,
+    "height": 0.02242323862912473,
+    "true_feature": 0.5333163460313416,
+    "near": 0.23799210090457384,
+    "near_same_height": 0.26041533953369855
+   }
+  },
+  {
+   "room": "5341b7e3-8a66-2cdd-8709-66a2159f0017",
+   "frames_seen": 5,
+   "scored_at_cm": 10,
+   "cases": 18,
+   "new_voxels": 54409,
+   "object_voxels": 5743,
+   "occupied_frac": 0.325074895697403,
+   "occ_iou": {
+    "model": 0.4784957991067246,
+    "height": 0.27173538927514285,
+    "near": 0.3733847888301101,
+    "near_same_height": 0.3601150767178119
+   },
+   "occ_auc": {
+    "model": 0.832968023714242,
+    "height": 0.6065543062349917,
+    "near": 0.6702423643292967,
+    "near_same_height": 0.6584235849652038
+   },
+   "cos": {
+    "model": 0.3990246653556824,
+    "height": 0.3640283942222595,
+    "true_feature": 1.0,
+    "near": 0.2460404485464096,
+    "near_same_height": 0.25782543420791626
+   },
+   "cos_objects": {
+    "model": 0.37441548705101013,
+    "height": 0.3193269371986389,
+    "true_feature": 1.0,
+    "near": 0.23269173502922058,
+    "near_same_height": 0.2443033754825592
+   },
+   "name_objects": {
+    "model": 0.2873062859132857,
+    "height": 0.034650879331359914,
+    "true_feature": 0.7106042138255267,
+    "near": 0.36966742120842766,
+    "near_same_height": 0.345638168204771
+   }
+  }
+ ],
+ "train": {
+  "20": {
+   "cases": 90,
+   "new_voxels": 61864,
+   "object_voxels": 8172,
+   "occupied_frac": 0.4707099443941549,
+   "occ_iou": {
+    "model": 0.5755988685582958,
+    "height": 0.4703958632970344,
+    "near": 0.3905752138185477,
+    "near_same_height": 0.4064909055992977
+   },
+   "occ_auc": {
+    "model": 0.8222293902766852,
+    "height": 0.6465664379960223,
+    "near": 0.6382707057479535,
+    "near_same_height": 0.6424686017470193
+   },
+   "cos": {
+    "model": 0.39710211753845215,
+    "height": 0.3435858190059662,
+    "true_feature": 1.0,
+    "near": 0.2854588031768799,
+    "near_same_height": 0.29932069778442383
+   },
+   "cos_objects": {
+    "model": 0.3709763288497925,
+    "height": 0.30822256207466125,
+    "true_feature": 1.0,
+    "near": 0.27560940384864807,
+    "near_same_height": 0.29056981205940247
+   },
+   "name_objects": {
+    "model": 0.2548947626040137,
+    "height": 0.047968673519334315,
+    "true_feature": 0.6497797356828194,
+    "near": 0.2382525697503671,
+    "near_same_height": 0.26725403817914833
+   }
+  },
+  "10": {
+   "cases": 90,
+   "new_voxels": 384753,
+   "object_voxels": 26776,
+   "occupied_frac": 0.30196515686687303,
+   "occ_iou": {
+    "model": 0.4343586991318758,
+    "height": 0.29650669792829903,
+    "near": 0.33533244358848735,
+    "near_same_height": 0.34400821368692963
+   },
+   "occ_auc": {
+    "model": 0.8132559874287544,
+    "height": 0.6329387446711804,
+    "near": 0.6419672265447286,
+    "near_same_height": 0.6464892668067562
+   },
+   "cos": {
+    "model": 0.3927207589149475,
+    "height": 0.3339233100414276,
+    "true_feature": 1.0,
+    "near": 0.28544262051582336,
+    "near_same_height": 0.29401078820228577
+   },
+   "cos_objects": {
+    "model": 0.3689309060573578,
+    "height": 0.3042810559272766,
+    "true_feature": 1.0,
+    "near": 0.29212164878845215,
+    "near_same_height": 0.29329851269721985
+   },
+   "name_objects": {
+    "model": 0.2857783089333732,
+    "height": 0.08257394681804602,
+    "true_feature": 0.6442709889453242,
+    "near": 0.2644158948311921,
+    "near_same_height": 0.2795040334628025
+   }
+  }
+ }
+}

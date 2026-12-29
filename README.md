@@ -72,3 +72,24 @@ Coarse voxels are therefore not the reason naming is weak.
 | Objects recovered by grouping, walls removed (touching alone: 156 of 366) | 195 | 156 | 152 |
 
 Predictions follow height and region and blend neighbouring objects.
+
+## Stage B: contrastive loss and free-space output
+
+Two runs each, 100 training rooms, 10 cm, tested on unseen rooms. `--contrast 1 --cos 1` was chosen over `--cos 0.1` on the
+10 threshold rooms, where the two were nearly tied.
+
+| | Plain | + contrastive | + free space | Copy nearest | Real DINO |
+|---|---|---|---|---|---|
+| Same object against other kinds (AUC) | 0.71 | 0.73 | 0.73 | 0.80 | 0.89 |
+| Object recognised in its room (chance 11%) | 36% | 59% | 60% | 49% | - |
+| Kind of object recognised in its room | 52% | 76% | 76% | 62% | - |
+| Voxels of objects named correctly | 19.8% | 25.4% | 24.6% | 22.0% | 61% |
+| Occupancy IoU | 0.593 | 0.587 | 0.585 | 0.409 | - |
+
+Copy nearest: occupancy from the nearest known voxel; naming from the nearest filled voxel of similar height.
+
+Free space (`voxel_jepa/free_space.py`, 30 rooms): clearance error 7.6 cm, against 8.7 cm for the typical value at that height.
+"Does the Go2 fit" AUC 0.72, against 0.62 from the predicted occupancy, 0.54 from the map seen so far and 0.51 from height.
+Free embeddings have mean similarity 0.77, so they are not constant.
+Limit: clearance is only scored where the scan can confirm it, about half of the free voxels, mostly those close to obstacles.
+This also makes the "map seen so far" clearance look worse than it is.
