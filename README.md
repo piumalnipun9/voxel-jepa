@@ -57,3 +57,18 @@ because the area and the depth sampling changed.
 
 10 cm is slightly better at occupancy (+0.012, 95% range 0.006 to 0.018) and no different on features or names.
 Coarse voxels are therefore not the reason naming is weak.
+
+## Do predicted embeddings tell objects apart?
+
+`voxel_jepa/embedding_map.py` measures it and `voxel_jepa/make_viewer.py` builds an offline 3D viewer (`runs/map/viewer.html`).
+29 unseen rooms, true occupancy given, mean of two models:
+
+| | Real DINO | Predicted | Copy nearest seen voxel |
+|---|---|---|---|
+| Same object against other kinds (AUC, 0.5 = chance) | 0.89 | 0.71 | 0.80 |
+| Same, only pairs 0.2 to 1 m apart | 0.82 | 0.58 | 0.62 |
+| Similarity between different kinds of object | 0.15 | 0.48 | 0.40 |
+| Object recognised among all objects in its room (chance 11%) | - | 36% | 49% |
+| Objects recovered by grouping, walls removed (touching alone: 156 of 366) | 195 | 156 | 152 |
+
+Predictions follow height and region and blend neighbouring objects.

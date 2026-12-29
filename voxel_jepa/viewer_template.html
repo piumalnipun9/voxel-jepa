@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Voxel embedding map</title>
+<style>
+body{margin:0;background:#14161a;color:#e6e6e6;font:14px system-ui,sans-serif}header{padding:12px 16px}h1{font-size:17px;margin:0 0 6px}p{margin:4px 0;color:#aeb4bd;max-width:100ch}
+button,select{background:#262a31;color:#eee;border:1px solid #444;border-radius:5px;padding:5px 9px;margin:4px 6px 0 0;font:inherit;cursor:pointer}button.on{background:#3d6fd1;border-color:#3d6fd1}
+#g{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:0 10px 10px}.v{position:relative;background:#1c1f25;border-radius:6px}.v b{position:absolute;left:10px;top:8px;font-weight:600;text-shadow:0 0 4px #000}
+canvas{width:100%;height:42vh;display:block;cursor:grab;touch-action:none}#s{min-height:1.4em;color:#fff}
+</style>
+<header><h1>Voxel embedding map: rooms the model never trained on</h1>
+<p>The prediction for each voxel was made before that voxel was seen. In the two embedding views, similar colours mean similar embeddings. Drag to turn, scroll to zoom, <b>click a voxel</b> to colour everything by similarity to it.</p>
+<div><select id="room"></select><button id="walls">Hide walls and unlabelled</button><button id="grp">Show groups instead</button><button id="clr">Clear click</button></div><p id="s"></p></header>
+<div id="g"></div>
+<script>/*DATA*/
+const D=(s,T)=>new T(Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer),K=64,$=i=>document.getElementById(i);
+const V=[["camera","Real colours"],["objects","True objects (labels)"],["dino","Real DINO embedding"],["pred","Predicted embedding"]];
+let R,yaw=.7,pitch=.75,zoom=1,sel=-1,hide=true,grp=false,sim=null;const cv=V.map(([k,t])=>{const d=document.createElement("div");d.className="v";d.innerHTML="<b></b><canvas></canvas>";$("g").append(d);return{k,t,b:d.firstChild,c:d.lastChild}});
+ROOMS.forEach((r,i)=>$("room").add(new Option("Room "+(i+1)+" ("+r.name+")",i)));
+function open_(i){const r=ROOMS[i];R={n:r.n,xyz:D(r.xyz,Uint8Array),cls:D(r.cls,Uint8Array),obj:D(r.obj,Int16Array),col:{},emb:{}};for(const k in r.col)R.col[k]=D(r.col[k],Uint8Array);for(const k in r.emb)R.emb[k]=D(r.emb[k],Int8Array);
+R.c=[0,1,2].map(a=>{let l=999,h=0;for(let j=0;j<r.n;j++){const x=R.xyz[j*3+a];l=Math.min(l,x);h=Math.max(h,x)}return(l+h)/2});R.r=Math.hypot(...[0,1,2].map(a=>{let l=999,h=0;for(let j=0;j<r.n;j++){const x=R.xyz[j*3+a];l=Math.min(l,x);h=Math.max(h,x)}return(h-l)/2}));sel=-1;sim=null;draw()}
+const heat=t=>{t=Math.max(0,Math.min(1,t));return t<.5?[40+t*2*40,50+t*2*110,110+t*2*60]:[80+(t-.5)*2*175,160+(t-.5)*2*70,170-(t-.5)*2*130]};
+function pick(i){sel=i;sim={};for(const k of["dino","pred"]){const e=R.emb[k],s=new Float32Array(R.n);const norm=j=>{let q=0;for(let a=0;a<K;a++)q+=e[j*K+a]**2;return Math.sqrt(q)||1};const m=norm(i);for(let j=0;j<R.n;j++){let q=0;for(let a=0;a<K;a++)q+=e[i*K+a]*e[j*K+a];s[j]=q/m/norm(j)}sim[k]=s}}
+function draw(){const cy=Math.cos(yaw),sy=Math.sin(yaw),cp=Math.cos(pitch),sp=Math.sin(pitch),n=R.n,st=[0,1,2,22],P=[];for(let j=0;j<n;j++){if(hide&&st.includes(R.cls[j]))continue;const x=R.xyz[j*3]-R.c[0],y=R.xyz[j*3+1]-R.c[1],z=R.xyz[j*3+2]-R.c[2],a=x*cy-y*sy,b=x*sy+y*cy;P.push([a,b*sp-z*cp,b*cp+z*sp,j])}
+P.sort((a,b)=>a[2]-b[2]);
+for(const v of cv){let k=v.k,t=v.t,S=null;if(sim&&(k=="dino"||k=="pred")){S=sim[k];t=(k=="dino"?"Real DINO":"Predicted")+": similarity to the clicked voxel (yellow = alike)"}else if(grp&&(k=="dino"||k=="pred")){k="g"+k;t="Groups found from "+(v.k=="dino"?"real DINO":"predicted")+" embeddings"}v.b.textContent=t;
+const c=v.c,d=devicePixelRatio||1,w=c.clientWidth*d,h=c.clientHeight*d;if(c.width!=w||c.height!=h){c.width=w;c.height=h}const x=c.getContext("2d");x.clearRect(0,0,w,h);const s=Math.min(w,h)/2/R.r*1.25*zoom,q=Math.max(1.5,s*1.25),C=R.col[k];v.P=P;v.s=s;
+for(const p of P){const j=p[3],e=S?heat(S[j]):[C[j*3],C[j*3+1],C[j*3+2]],l=.72+.28*(p[2]/R.r+1)/2;x.fillStyle=j==sel?"#f0f":`rgb(${e[0]*l|0},${e[1]*l|0},${e[2]*l|0})`;const u=j==sel?q*1.8:q;x.fillRect(w/2+p[0]*s-u/2,h/2+p[1]*s-u/2,u,u)}}
+$("s").textContent=sel>=0?`Clicked: ${NYU[R.cls[sel]]} (object ${R.obj[sel]})`:""}
+for(const v of cv){let p=null,mv=0;v.c.onpointerdown=e=>{p=[e.clientX,e.clientY];mv=0;v.c.setPointerCapture(e.pointerId)};v.c.onpointermove=e=>{if(!p)return;const dx=e.clientX-p[0],dy=e.clientY-p[1];mv+=Math.abs(dx)+Math.abs(dy);yaw+=dx*.008;pitch=Math.max(0,Math.min(1.57,pitch+dy*.008));p=[e.clientX,e.clientY];requestAnimationFrame(draw)};
+v.c.onpointerup=e=>{p=null;if(mv>4)return;const r=v.c.getBoundingClientRect(),d=devicePixelRatio||1,x=((e.clientX-r.left)*d-v.c.width/2)/v.s,y=((e.clientY-r.top)*d-v.c.height/2)/v.s;let b=-1;for(const q of v.P)if(Math.abs(q[0]-x)<.8&&Math.abs(q[1]-y)<.8)b=q[3];if(b>=0){pick(b);draw()}};
+v.c.addEventListener("wheel",e=>{e.preventDefault();zoom*=Math.exp(-e.deltaY*.001);draw()},{passive:false})}
+$("room").onchange=e=>open_(+e.target.value);$("clr").onclick=()=>{sel=-1;sim=null;draw()};
+const tog=()=>{$("walls").className=hide?"on":"";$("walls").textContent=hide?"Show walls and unlabelled":"Hide walls and unlabelled";$("grp").className=grp?"on":"";$("grp").textContent=grp?"Show embedding colours":"Show groups instead"};
+$("walls").onclick=()=>{hide=!hide;tog();draw()};$("grp").onclick=()=>{grp=!grp;sel=-1;sim=null;tog();draw()};onresize=draw;tog();open_(0);
+if(location.hash){const h=new URLSearchParams(location.hash.slice(1));if(h.has("room")){$("room").value=h.get("room");open_(+h.get("room"))}if(h.has("groups")){grp=true;tog()}draw()}
+</script></html>
